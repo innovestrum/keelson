@@ -19,6 +19,34 @@ a senior engineer's terse handover note, not a tutorial. Aim short; re-cut after
 drafting. This rule is itself ported from the InnoVestrum standards the
 establisher carries into client repos.
 
+## Engineering standards
+
+InnoVestrum's floor for every change, written here in full; nothing outside the repo adds
+to it. The rest of this file is keelson's own rules on top. keelson is Markdown and
+symlinks, so the code rules bind whatever code it grows (scripts, checks).
+
+- **Code** — clean code, DRY, SOLID, KISS, YAGNI, GRASP. Keep cyclomatic and cognitive
+  complexity, coupling and inheritance depth low. OOP with inheritance, composition and
+  polymorphism; dependency injection and inversion of control. Extensible, not
+  over-engineered; prefer modern libraries. Comments only for the non-obvious or tricky.
+- **Ask before hardcoding** a value to fix a bug or issue.
+- **Keep `README.md` current** as the pack evolves.
+- **`TODO(ref):` + its removal trigger** on every temporary doc passage or workaround, so
+  the marker and what it guards go in one cut when the trigger fires.
+- **Before every push**, run the linters and formatters that fail in seconds on the
+  changed files, with CI's flags and config; heavy builds and suites stay in CI. Every fix
+  known in a round (CI red, review findings, critic items) goes in one push, never one per
+  fix.
+- **Cloud** — 12-factor and cloud-native; Alpine-based images for containers.
+- **Authoring** — the golden rule above, for skills, templates, commands, this file,
+  READMEs and ADRs.
+- **Diagrams** — Mermaid in fenced ` ```mermaid ` blocks by default; PlantUML only for a
+  UML class or abstraction-layer view Mermaid can't draw, and never with
+  `skinparam backgroundColor transparent` (invisible on dark themes): an explicit light
+  fill and dark text. Colour carries meaning, not decoration: one palette across a doc
+  set, the same look for related diagrams, fills only for semantic groups (clusters,
+  stages, terminals, decisions), in values that survive light and dark themes.
+
 ## How the pieces fit
 
 - **Two skills, one shared template set.** The lifecycle templates + tracker notes are read
