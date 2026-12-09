@@ -265,7 +265,7 @@ Every file here, and every file the establisher writes, obeys it:
 
 > **Never tell the agent how to do what it already knows.** Write only **gaps**, **gotchas**, and **pointers**. Cut generic CLI/API syntax, config formats, and obvious procedure. A senior engineer's terse handover note, not a tutorial.
 
-That rule, and the engineering standards keelson carries into client repos, come from [innovestrum/agent-skills](https://github.com/innovestrum/agent-skills).
+That rule is part of the InnoVestrum engineering standards: keelson's own are in [`AGENTS.md`](AGENTS.md), and the ones it carries into client repos are in [`templates/AGENTS.client.md`](templates/AGENTS.client.md) §6.
 
 ## Trackers
 
