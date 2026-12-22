@@ -1,7 +1,7 @@
 # Codex UI + invocation metadata for the adopt-keelson skill (optional; SKILL.md is the source of truth).
 interface:
   display_name: "Adopt keelson"
-  short_description: "Three questions, then rules that keep agents on the written intent and bring strategic calls to you."
+  short_description: "Three questions, then rules: you decide the strategy, the agent decides the tactics."
 policy:
   # Adopting is a deliberate act, but a clear ask ("set up the agentic workflow") may trigger it.
   allow_implicit_invocation: true

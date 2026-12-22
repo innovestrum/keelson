@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470" role="img" aria-labelledby="t d">
-  <title id="t">Escalation</title>
-  <desc id="d">The agent asks: can I drop guest orders? They cause most of the wait. Option a, keep them and speed up the address check, is recommended. Option b, drop them so everyone needs an account. You pick a. The answer is written into the Decisions of the intent, and the agent carries on.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-labelledby="t d">
+  <title id="t">How the agent asks</title>
+  <desc id="d">1: the agent asks, can I remove guest orders? 2: you answer a, keep them. 3: the answer becomes part of the strategy. 4: the work goes on.</desc>
   <defs>
     <linearGradient id="sea" x1="0" y1="0" x2="0.65" y2="1">
       <stop offset="0" stop-color="#1d2e51"/>
@@ -8,51 +8,72 @@
     </linearGradient>
   </defs>
   <style>
-    /* Base styles are the final frame; every animation shares one 12s loop. */
+    /* Text never moves or hides. Base styles are the final frame; every animation shares one 18s loop. */
     text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f3f7fc; }
-    .soft { fill: #b9c8e2; } .owner { fill: #f0bd68; } .agent { fill: #a9c4f5; } .drift { fill: #ff9d8c; } .ok { fill: #8ee0bb; }
+    .soft { fill: #b9c8e2; } .owner { fill: #f0bd68; } .agent { fill: #a9c4f5; } .drift { fill: #ff9d8c; } .ok { fill: #8ee0bb; } .ink { fill: #241a0b; }
     .b { font-weight: 700; }
-    .q { animation: q 12s linear infinite; }
-    @keyframes q { 0%, 3% { opacity: 0; transform: translate(0, 8px); } 5.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
-    .oa { animation: oa 12s linear infinite; }
-    @keyframes oa { 0%, 13% { opacity: 0; transform: translate(0, 8px); } 15.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
-    .ob { animation: ob 12s linear infinite; }
-    @keyframes ob { 0%, 19% { opacity: 0; transform: translate(0, 8px); } 21.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
-    .rec { animation: rec 12s linear infinite; }
-    @keyframes rec { 0%, 26% { opacity: 0; transform: translate(0, 8px); } 28.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
-    .pick { animation: pick 12s linear infinite; }
-    @keyframes pick { 0%, 40% { opacity: 0; transform: translate(0, 0px); } 41.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
-    .go { animation: go 12s linear infinite; }
-    @keyframes go { 0%, 70% { opacity: 0; transform: translate(0, 8px); } 72.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
-    .land { animation: land 12s linear infinite; }
-    @keyframes land { 0%, 61% { opacity: 0; transform: translate(0, 8px); } 63.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
-    .fly { animation: fly 12s ease-in-out infinite; }
-    @keyframes fly { 0%, 47% { opacity: 0; transform: translate(-404px, -8px); } 49% { opacity: 1; transform: translate(-404px, -8px); } 60%, 97% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
-    .empty { animation: empty 12s linear infinite; }
-    @keyframes empty { 0%, 56% { opacity: 1; } 59%, 100% { opacity: 0; } }
-    .empty { opacity: 0; }
+    .lit { stroke-dasharray: 100 100; }
+    .dot { stroke-dasharray: 0.1 200; opacity: 0; }
+    .s1 { animation: s1 18s linear infinite; }
+    @keyframes s1 { 0%, 4% { opacity: 0; } 7%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .s2 { animation: s2 18s linear infinite; }
+    @keyframes s2 { 0%, 18% { opacity: 0; } 21%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .s3 { animation: s3 18s linear infinite; }
+    @keyframes s3 { 0%, 34% { opacity: 0; } 37%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .s4 { animation: s4 18s linear infinite; }
+    @keyframes s4 { 0%, 48% { opacity: 0; } 51%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .l1 { animation: l1 18s linear infinite; }
+    @keyframes l1 { 0%, 25% { stroke-dashoffset: 100; opacity: 1; } 33%, 96% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    .l1d { animation: l1d 18s linear infinite; }
+    @keyframes l1d { 0%, 24.9% { stroke-dashoffset: 0; opacity: 0; } 25% { stroke-dashoffset: 0; opacity: 1; } 33% { stroke-dashoffset: -100; opacity: 1; } 34%, 100% { stroke-dashoffset: -100; opacity: 0; } }
+    .l2 { animation: l2 18s linear infinite; }
+    @keyframes l2 { 0%, 40% { stroke-dashoffset: 100; opacity: 1; } 47%, 96% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    .l2d { animation: l2d 18s linear infinite; }
+    @keyframes l2d { 0%, 39.9% { stroke-dashoffset: 0; opacity: 0; } 40% { stroke-dashoffset: 0; opacity: 1; } 47% { stroke-dashoffset: -100; opacity: 1; } 48%, 100% { stroke-dashoffset: -100; opacity: 0; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
-  <rect x="1" y="1" width="798" height="468" rx="22" fill="url(#sea)" stroke="#3a527f"/>
-  <rect x="36" y="32" width="424" height="406" rx="16" fill="#16243f" stroke="#a9c4f5" stroke-width="2"/>
-  <text x="62" y="72" font-size="20" class="b agent">The agent asks</text>
-  <g class="q"><text x="62" y="112" font-size="26" class="b">Can I drop guest orders?</text><text x="62" y="146" font-size="20" class="soft">They cause most of the wait.</text></g>
-  <g class="oa"><rect x="58" y="172" width="380" height="92" rx="12" fill="#263963" stroke="#7d93bf" stroke-width="2"/>
-    <rect class="pick" x="58" y="172" width="380" height="92" rx="12" fill="#f0bd68" fill-opacity=".16" stroke="#f0bd68" stroke-width="3"/>
-    <text x="78" y="210" font-size="22" class="b">a</text><text x="106" y="210" font-size="22">Keep them</text><text x="106" y="242" font-size="20" class="soft">speed up the address check</text></g>
-  <text x="420" y="208" font-size="18" text-anchor="end" class="rec agent">recommended</text>
-  <g class="ob"><rect x="58" y="280" width="380" height="92" rx="12" fill="#263963" stroke="#7d93bf" stroke-width="2"/>
-    <text x="78" y="318" font-size="22" class="b">b</text><text x="106" y="318" font-size="22">Drop them</text><text x="106" y="350" font-size="20" class="soft">everyone needs an account</text></g>
-  <g class="pick"><text x="62" y="412" font-size="22" class="b owner">You: a</text></g>
-  <path d="M472,218 h26 m-9,-8 l9,8 l-9,8" fill="none" stroke="#f0bd68" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" class="pick"/>
-  <rect x="510" y="32" width="254" height="284" rx="16" fill="#16243f" stroke="#3a527f" stroke-width="2"/>
-  <text x="534" y="72" font-size="20" class="b">Intent</text>
-  <text x="534" y="112" font-size="20" class="b owner">Goal</text>
-  <text x="534" y="140" font-size="20" class="soft">Checkout feels fast</text>
-  <text x="534" y="186" font-size="20" class="b owner">Decisions</text>
-  <text x="534" y="216" font-size="20" class="soft empty">None yet</text>
-  <g class="fly"><rect x="528" y="198" width="218" height="46" rx="10" fill="#f0bd68"/><text x="637" y="228" font-size="20" text-anchor="middle" class="b" style="fill:#241a0b">Keep guest orders</text></g>
-  <text x="534" y="286" font-size="18" class="soft land">written down first</text>
-<g class="go"><circle cx="529" cy="380" r="15" fill="#8ee0bb"/><path d="M523.5,380.5 l4,4.5 l7.5,-9" fill="none" stroke="#0f1c34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
-  <text x="556" y="387" font-size="22" class="b go">The agent goes on</text>
+  <rect x="1" y="1" width="798" height="478" rx="22" fill="url(#sea)" stroke="#3a527f"/>
+  <rect x="36" y="30" width="424" height="420" rx="16" fill="#16243f" stroke="#4d6592" stroke-width="2"/>
+  <rect class="s1" x="36" y="30" width="424" height="420" rx="16" fill="#a9c4f5" fill-opacity=".16" stroke="#a9c4f5" stroke-width="3"/>
+  <circle cx="76" cy="66" r="15" fill="#a9c4f5"/><circle class="s1" cx="76" cy="66" r="18" fill="none" stroke="#a9c4f5" stroke-width="3"/>
+  <text x="76" y="73" font-size="20" text-anchor="middle" class="b ink">1</text>
+  <text x="102" y="73" font-size="22" class="b agent">The agent asks</text>
+  <text x="62" y="122" font-size="26" class="b">Can I remove guest orders?</text>
+  <text x="62" y="154" font-size="20" class="soft">They cause most of the wait.</text>
+  <rect x="58" y="178" width="380" height="88" rx="12" fill="#263963" stroke="#4d6592" stroke-width="2"/>
+  <rect class="s2" x="58" y="178" width="380" height="88" rx="12" fill="#f0bd68" fill-opacity=".16" stroke="#f0bd68" stroke-width="3"/>
+  <text x="78" y="215" font-size="22" class="b">a</text>
+  <text x="106" y="215" font-size="22">Keep them</text>
+  <text x="106" y="247" font-size="20" class="soft">make the address check faster</text>
+  <text x="424" y="213" font-size="18" text-anchor="end" class="agent">recommended</text>
+  <rect x="58" y="280" width="380" height="88" rx="12" fill="#263963" stroke="#4d6592" stroke-width="2"/>
+  <text x="78" y="317" font-size="22" class="b">b</text>
+  <text x="106" y="317" font-size="22">Remove them</text>
+  <text x="106" y="349" font-size="20" class="soft">everyone needs an account</text>
+  <circle cx="76" cy="410" r="15" fill="#f0bd68"/><circle class="s2" cx="76" cy="410" r="18" fill="none" stroke="#f0bd68" stroke-width="3"/>
+  <text x="76" y="417" font-size="20" text-anchor="middle" class="b ink">2</text>
+  <text x="102" y="417" font-size="22" class="b owner">You answer: “a”</text>
+  <path d="M440,222 H508" fill="none" stroke="#4d6592" stroke-width="3"/>
+  <path class="l1 lit" pathLength="100" d="M440,222 H508" fill="none" stroke="#f0bd68" stroke-width="4"/>
+  <path class="l1d dot" pathLength="100" d="M440,222 H508" fill="none" stroke="#f0bd68" stroke-width="15" stroke-linecap="round"/>
+  <rect x="510" y="30" width="254" height="276" rx="16" fill="#16243f" stroke="#4d6592" stroke-width="2"/>
+  <rect class="s3" x="510" y="30" width="254" height="276" rx="16" fill="#f0bd68" fill-opacity=".16" stroke="#f0bd68" stroke-width="3"/>
+  <circle cx="546" cy="66" r="15" fill="#f0bd68"/><circle class="s3" cx="546" cy="66" r="18" fill="none" stroke="#f0bd68" stroke-width="3"/>
+  <text x="546" y="73" font-size="20" text-anchor="middle" class="b ink">3</text>
+  <text x="572" y="73" font-size="22" class="b owner">The strategy</text>
+  <text x="534" y="118" font-size="20" class="b">Goal</text>
+  <text x="534" y="146" font-size="20" class="soft">Checkout is fast</text>
+  <text x="534" y="194" font-size="20" class="b">Decisions</text>
+  <rect x="526" y="206" width="222" height="46" rx="10" fill="#263963" stroke="#4d6592" stroke-width="2"/>
+  <rect class="s3" x="526" y="206" width="222" height="46" rx="10" fill="#f0bd68" fill-opacity=".16" stroke="#f0bd68" stroke-width="3"/>
+  <text x="637" y="236" font-size="20" text-anchor="middle" class="b">Keep guest orders</text>
+  <text x="534" y="284" font-size="18" class="soft">saved, so asked once</text>
+  <path d="M637,308 V378" fill="none" stroke="#4d6592" stroke-width="3"/>
+  <path class="l2 lit" pathLength="100" d="M637,308 V378" fill="none" stroke="#8ee0bb" stroke-width="4"/>
+  <path class="l2d dot" pathLength="100" d="M637,308 V378" fill="none" stroke="#8ee0bb" stroke-width="15" stroke-linecap="round"/>
+  <rect x="510" y="380" width="254" height="70" rx="16" fill="#16243f" stroke="#4d6592" stroke-width="2"/>
+  <rect class="s4" x="510" y="380" width="254" height="70" rx="16" fill="#8ee0bb" fill-opacity=".16" stroke="#8ee0bb" stroke-width="3"/>
+  <circle cx="540" cy="415" r="15" fill="#8ee0bb"/><circle class="s4" cx="540" cy="415" r="18" fill="none" stroke="#8ee0bb" stroke-width="3"/>
+  <text x="540" y="422" font-size="20" text-anchor="middle" class="b ink">4</text>
+  <text x="564" y="422" font-size="22" class="b ok">The work goes on</text>
 </svg>

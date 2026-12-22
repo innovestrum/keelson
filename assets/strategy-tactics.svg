@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 344" width="800" height="344" role="img" aria-labelledby="t d">
+  <title id="t">Strategy and tactics</title>
+  <desc id="d">Strategy is what we do and why, and you decide. Tactics is how we do it, and the agent decides. The strategy sets the line between them.</desc>
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#1d2e51"/>
+      <stop offset="1" stop-color="#0f1c34"/>
+    </linearGradient>
+  </defs>
+  <style>
+    /* Text never moves or hides. Base styles are the final frame; every animation shares one 14s loop. */
+    text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f3f7fc; }
+    .soft { fill: #b9c8e2; } .owner { fill: #f0bd68; } .agent { fill: #a9c4f5; } .drift { fill: #ff9d8c; } .ok { fill: #8ee0bb; } .ink { fill: #241a0b; }
+    .b { font-weight: 700; }
+    .lit { stroke-dasharray: 100 100; }
+    .dot { stroke-dasharray: 0.1 200; opacity: 0; }
+    .st { animation: st 14s linear infinite; }
+    @keyframes st { 0%, 4% { opacity: 0; } 7%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .ta { animation: ta 14s linear infinite; }
+    @keyframes ta { 0%, 38% { opacity: 0; } 41%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .ln { animation: ln 14s linear infinite; }
+    @keyframes ln { 0%, 18% { stroke-dashoffset: 100; opacity: 1; } 32%, 96% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="1" y="1" width="798" height="342" rx="22" fill="url(#sea)" stroke="#3a527f"/>
+  <rect x="36" y="30" width="330" height="236" rx="16" fill="#16243f" stroke="#4d6592" stroke-width="2"/>
+  <rect class="st" x="36" y="30" width="330" height="236" rx="16" fill="#f0bd68" fill-opacity=".16" stroke="#f0bd68" stroke-width="3"/>
+  <path d="M66,92 V56 M66,57 H92 L85,66 L92,75 H66" fill="none" stroke="#f0bd68" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="112" y="84" font-size="30" class="b owner">STRATEGY</text>
+  <text x="60" y="136" font-size="24"><tspan class="b">what</tspan> we do and <tspan class="b">why</tspan></text>
+  <text x="60" y="172" font-size="20" class="soft">“Guests can order too”</text>
+  <rect x="60" y="200" width="150" height="44" rx="22" fill="#f0bd68"/>
+  <text x="135.0" y="229" font-size="22" text-anchor="middle" class="b ink">you decide</text>
+  <rect x="434" y="30" width="330" height="236" rx="16" fill="#16243f" stroke="#4d6592" stroke-width="2"/>
+  <rect class="ta" x="434" y="30" width="330" height="236" rx="16" fill="#a9c4f5" fill-opacity=".16" stroke="#a9c4f5" stroke-width="3"/>
+  <path d="M460,60 l4,4 l7,-8 M480,60 H494 M460,84 l4,4 l7,-8 M480,84 H494" fill="none" stroke="#a9c4f5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="510" y="84" font-size="30" class="b agent">TACTICS</text>
+  <text x="458" y="136" font-size="24"><tspan class="b">how</tspan> we do it</text>
+  <text x="458" y="172" font-size="20" class="soft">“Load all prices together”</text>
+  <rect x="458" y="200" width="214" height="44" rx="22" fill="#a9c4f5"/>
+  <text x="565.0" y="229" font-size="22" text-anchor="middle" class="b ink">the agent decides</text>
+  <path d="M400,30 V282" stroke="#4d6592" stroke-width="3"/>
+  <path class="ln lit" pathLength="100" d="M400,30 V282" fill="none" stroke="#f3f7fc" stroke-width="5" stroke-linecap="round"/>
+  <text x="400" y="316" font-size="22" text-anchor="middle" class="b">The strategy sets the line</text>
+</svg>

@@ -2,18 +2,19 @@
 name: adopt-keelson
 description: >-
   Set up keelson in this repo: three questions, then one page in AGENTS.md and three short
-  skills that keep an agent on the written intent and bring strategic calls to the owner.
-  Also upgrades a repo that adopted keelson 0.x. Trigger on "adopt keelson", "set up
+  skills. The agent decides tactics itself and brings strategy to the owner.
+  Also upgrades a repo that adopted an older keelson. Trigger on "adopt keelson", "set up
   keelson", "upgrade keelson".
 ---
 
 # Adopt keelson
 
-The **intent** is written before the code, the agent makes every move that fits it, and a
-move that would change it goes to the owner. Everything you write comes from `templates/`.
-Fill, don't invent.
+Every move is **strategy** (what and why, the owner decides) or **tactics** (how, the agent
+decides). The strategy sets the line between them, so it is written down before the code.
+Everything you write comes from `templates/`. Fill, don't invent.
 
-The repo already has `frame-the-change` or `plan-the-work` skills → read **Upgrade** first.
+The repo already has a `write-the-intent`, `frame-the-change` or `plan-the-work` skill → read
+**Upgrade** first.
 
 ## 1 · Look first
 
@@ -28,7 +29,7 @@ Each with your suggestion, so "yes" is a complete answer. Ask nothing else.
 | Question | Fills | Watch for |
 |---|---|---|
 | Where does the intent live? | `{{intent_home}}` | It must exist before the code, so not the change description. Issues suit most repos; a docs folder suits one with no tracker. |
-| What is always your call? | `{{strategic_calls}}` | Propose from what you saw: new dependencies, public API, stored data, prices, copy, deploys. Get at least one the owner names themself: it shows they read the list. |
+| What is strategy in this project? | `{{strategy}}` | Two halves: where it is written (roadmap, design, decision records; link them) and which decisions are always the owner's. Propose from what you saw: new dependencies, public API, stored data, prices, copy, deploys. Get at least one the owner names themself: it shows they read the list. |
 | Where should questions reach you? | `{{ask_channel}}` | Chat today. <!-- TODO(keelboard#15): offer keelboard once agents can push asks to it, with its steps in ask-board: push, inbox, record, settle, act. --> |
 
 ## 3 · Write
@@ -48,20 +49,25 @@ Each with your suggestion, so "yes" is a complete answer. Ask nothing else.
 No `{{` left in what you wrote. Then the files, and the three answers as recorded. Suggest
 trying it on the next real request, not on a demo.
 
-## Upgrade from 0.x
+## Upgrade
 
-0.x wrote numbered `AGENTS.md` sections and a skill per idea, and the owner may have edited
+**From 1.0.0:** replace the page and the three skills with the current templates. *Always the
+owner's here* carries over as `{{strategy}}`; ask only where the strategy is written.
+
+**From 0.x:**
+
+It wrote numbered `AGENTS.md` sections and a skill per idea, and the owner may have edited
 any of them. Show the plan and get a yes before deleting or replacing.
 
 - `frame-the-change` + `plan-the-work` → `write-the-intent`; `{{intent_home}}` is where
   their plans go now. Point the other skills' references at the new name.
 - "How we work" and "When in doubt" → the page. The owner's own list of strategic moves
-  carries over as `{{strategic_calls}}`.
+  carries over as `{{strategy}}`.
 - The question ledger → `ask-board`.
 - Everything else (gates, status flow, milestones, roles, standards) keeps working and is
   the repo's own from now on. keelson no longer ships it; don't delete it unasked.
 
 ## Gotchas
 
-- **The strategic list is the owner's.** One you filled in silently is one nobody agreed to,
+- **The strategy is the owner's.** One you filled in silently is one nobody agreed to,
   and the first surprise costs their trust in the whole setup.

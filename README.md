@@ -1,47 +1,59 @@
 <p align="center">
-  <img src="assets/logo.svg" alt="keelson: fast agents, your calls" width="560">
+  <img src="assets/logo.svg" alt="keelson: your strategy, agent tactics" width="560">
 </p>
 
-AI agents are fast. Sooner or later one makes a call that was yours, keeps going, and you
-find out at review.
+AI agents work fast. But sometimes an agent makes a big decision without you, and you notice
+it too late.
 
-**keelson teaches an agent to tell its calls from yours.** It makes its own without asking
-and brings you the rest before anything is built.
+keelson is a small set of rules that stops this. It puts every step of the agent into one of
+two groups:
 
 <p align="center">
-  <img src="assets/drift.svg" alt="Two ships head for the same goal. Without keelson, one drops guest orders to be faster, drifts off course, and you find out at review. With keelson, the other stops, asks “Can I drop guest orders?”, hears “No, keep them”, and sails straight to the goal." width="800">
+  <img src="assets/strategy-tactics.svg" alt="Strategy: what we do and why, you decide. Tactics: how we do it, the agent decides. The strategy sets the line between them." width="800">
 </p>
 
-## Three ideas
-
-### 1. Intent: write down what you want
-
-Before any code, the agent turns your request into five short parts. Three are yours, two are
-its own.
+The agent does the tactics without asking. When a step changes the strategy, it stops and asks
+you first.
 
 <p align="center">
-  <img src="assets/intent.svg" alt="“Make checkout faster” becomes an intent. Yours, only you change it: Goal, Not doing, Decisions. The agent’s, it edits freely: Plan, Assumptions." width="800">
+  <img src="assets/drift.svg" alt="Two ships sail to the same goal. The straight line is your strategy. Without keelson, the agent removes guest orders to be faster, leaves the line, and you notice too late. With keelson, it asks “Can I remove guest orders?”, you say “No, keep them”, and it goes straight to the goal." width="800">
 </p>
 
-### 2. The line: one question for every move
+## How it works
 
-If a move fits the intent, the agent just makes it. If it would change the intent, it is your
-call.
+### 1. The strategy is written down first
+
+You ask for something. Before writing any code, the agent writes a short note, called the
+**intent**. One part is the strategy, the other part is the tactics.
 
 <p align="center">
-  <img src="assets/line.svg" alt="Would this move change the intent? No, the agent does it: look up prices at once, add a test, rename a helper. Yes, you decide: drop guest orders." width="800">
+  <img src="assets/intent.svg" alt="You ask: “Make checkout faster”. The note has two parts. Strategy, you decide: Goal, Not doing, Decisions. Tactics, the agent decides: Plan, Assumptions." width="800">
 </p>
 
-### 3. Escalation: a question you can answer in a word
+Some decisions are strategy in every task, for example prices or new dependencies. You name
+them once, for the whole project.
 
-You get options and a recommendation, not a wall of text. Your answer goes into the intent
-first, so nobody asks twice.
+### 2. The strategy sets the line
+
+Before each step, the agent asks itself one question: *does this change the strategy?*
+
+- **No:** the step is inside the line. The agent works alone.
+- **Yes:** the step is outside the line. The agent asks you first.
 
 <p align="center">
-  <img src="assets/ask.svg" alt="The agent asks “Can I drop guest orders?” with two options and recommends keeping them. You answer “a”. “Keep guest orders” is written into the intent’s Decisions, and the agent goes on." width="800">
+  <img src="assets/line.svg" alt="Inside the line, the agent works alone: load all prices together, add a test, rename a function. This is tactics. Outside the line, you decide: remove guest orders. This is strategy, so the agent asks you." width="800">
 </p>
 
-## Set it up
+### 3. You answer, and the work goes on
+
+You get a short question with options and a recommendation. Often one letter is enough. The
+agent saves your answer in the strategy, so it doesn't ask the same thing again.
+
+<p align="center">
+  <img src="assets/ask.svg" alt="1. The agent asks “Can I remove guest orders?” and recommends keeping them. 2. You answer “a”. 3. “Keep guest orders” is saved in the strategy. 4. The work goes on." width="800">
+</p>
+
+## Install
 
 **Claude Code**
 
@@ -57,25 +69,25 @@ git clone https://github.com/innovestrum/keelson
 ln -s "$PWD/keelson/skills/adopt-keelson" ~/.agents/skills/adopt-keelson
 ```
 
-Then say **“adopt keelson”** in your repo and answer three questions:
+Open your project, write **“adopt keelson”** to the agent, and answer three questions:
 
-1. Where does the intent live? *Issues, or a docs folder.*
-2. What is always your call? *New dependencies, prices, stored data…*
-3. Where should questions reach you? *Chat.*
+1. **Where do we keep the notes?** For example, in issues or in a docs folder.
+2. **What is strategy in this project?** For example, the roadmap, prices, new dependencies.
+3. **Where should the agent ask you?** For now, in the chat.
    <!-- TODO(keelboard#15): add keelboard once agents can push asks to it. -->
 
-You get one page in `AGENTS.md` and three short skills: `write-the-intent`,
-`respond-to-uncertainty` and `ask-board`. They are plain Markdown in your repo, yours to edit.
+The agent adds one page to your `AGENTS.md` and three short skills. They are simple text files
+in your project, and you can change them.
 
 ## Good to know
 
-- **It is not a development process.** Your tracker, CI, reviews and code style stay as they
-  are.
-- **It is guidance, not a lock.** An agent can still misjudge a move, so keep your reviews.
-- **Coming next:** [keelboard](https://github.com/innovestrum/keelboard), a small self-hosted
-  board where the questions wait for you instead of scrolling away in chat.
-- **Coming from 0.x?** What you have keeps working. Say “upgrade keelson” to move to the three
-  ideas. The old gates, milestones and roles are in
+- **Your process stays the same.** keelson doesn't change your tracker, tests or code reviews.
+- **It is a set of rules, not a lock.** An agent can still make a mistake, so keep your
+  reviews.
+- **Do you have an older version?** Update the plugin and write “upgrade keelson” in your
+  project. The agent shows you a plan first. The old gates, milestones and roles are in
   [v0.6.0](https://github.com/innovestrum/keelson/tree/v0.6.0).
+- **Next step:** [keelboard](https://github.com/innovestrum/keelboard), a small board that
+  keeps all the agent's questions in one place.
 
-Working on keelson itself: [`AGENTS.md`](AGENTS.md) · [MIT](LICENSE) © InnoVestrum
+[How to work on keelson](AGENTS.md) · [MIT](LICENSE) © InnoVestrum

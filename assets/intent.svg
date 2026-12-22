@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470" role="img" aria-labelledby="t d">
-  <title id="t">The intent</title>
-  <desc id="d">You say: make checkout faster. The agent writes five short parts. Goal, Not doing and Decisions are yours and only you change them. Plan and Assumptions are the agent’s, and it edits them freely.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="t d">
+  <title id="t">Strategy and tactics in one short note</title>
+  <desc id="d">You say: make checkout faster. The agent writes a short note. Goal, Not doing and Decisions are strategy: what and why, and you decide. Plan and Assumptions are tactics: how, and the agent decides.</desc>
   <defs>
     <linearGradient id="sea" x1="0" y1="0" x2="0.65" y2="1">
       <stop offset="0" stop-color="#1d2e51"/>
@@ -8,37 +8,68 @@
     </linearGradient>
   </defs>
   <style>
-    /* Base styles are the final frame; every animation shares one 12s loop. */
+    /* Text never moves or hides. Base styles are the final frame; every animation shares one 18s loop. */
     text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f3f7fc; }
-    .soft { fill: #b9c8e2; } .owner { fill: #f0bd68; } .agent { fill: #a9c4f5; } .drift { fill: #ff9d8c; } .ok { fill: #8ee0bb; }
+    .soft { fill: #b9c8e2; } .owner { fill: #f0bd68; } .agent { fill: #a9c4f5; } .drift { fill: #ff9d8c; } .ok { fill: #8ee0bb; } .ink { fill: #241a0b; }
     .b { font-weight: 700; }
-    .s0 { animation: s0 12s linear infinite; }
-    @keyframes s0 { 0%, 3% { opacity: 0; transform: translate(0, 8px); } 5.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
-    .s1 { animation: s1 12s linear infinite; }
-    @keyframes s1 { 0%, 14% { opacity: 0; transform: translate(0, 8px); } 16.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
-    .s2 { animation: s2 12s linear infinite; }
-    @keyframes s2 { 0%, 22% { opacity: 0; transform: translate(0, 8px); } 24.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
-    .s3 { animation: s3 12s linear infinite; }
-    @keyframes s3 { 0%, 30% { opacity: 0; transform: translate(0, 8px); } 32.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
-    .s4 { animation: s4 12s linear infinite; }
-    @keyframes s4 { 0%, 44% { opacity: 0; transform: translate(0, 8px); } 46.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
-    .s5 { animation: s5 12s linear infinite; }
-    @keyframes s5 { 0%, 53% { opacity: 0; transform: translate(0, 8px); } 55.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
-    .s6 { animation: s6 12s linear infinite; }
-    @keyframes s6 { 0%, 66% { opacity: 0; transform: translate(0, 8px); } 68.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
-    .s7 { animation: s7 12s linear infinite; }
-    @keyframes s7 { 0%, 71% { opacity: 0; transform: translate(0, 8px); } 73.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+    .lit { stroke-dasharray: 100 100; }
+    .dot { stroke-dasharray: 0.1 200; opacity: 0; }
+    .l0 { animation: l0 18s linear infinite; }
+    @keyframes l0 { 0%, 4% { stroke-dashoffset: 100; opacity: 1; } 9%, 96% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    .l0d { animation: l0d 18s linear infinite; }
+    @keyframes l0d { 0%, 3.9% { stroke-dashoffset: 0; opacity: 0; } 4% { stroke-dashoffset: 0; opacity: 1; } 9% { stroke-dashoffset: -100; opacity: 1; } 10%, 100% { stroke-dashoffset: -100; opacity: 0; } }
+    .st { animation: st 18s linear infinite; }
+    @keyframes st { 0%, 9% { opacity: 0; } 12%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .ta { animation: ta 18s linear infinite; }
+    @keyframes ta { 0%, 30% { opacity: 0; } 33%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .r1 { animation: r1 18s linear infinite; }
+    @keyframes r1 { 0%, 12% { opacity: 0; } 15%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .r2 { animation: r2 18s linear infinite; }
+    @keyframes r2 { 0%, 17% { opacity: 0; } 20%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .r3 { animation: r3 18s linear infinite; }
+    @keyframes r3 { 0%, 22% { opacity: 0; } 25%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .r4 { animation: r4 18s linear infinite; }
+    @keyframes r4 { 0%, 34% { opacity: 0; } 37%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .r5 { animation: r5 18s linear infinite; }
+    @keyframes r5 { 0%, 39% { opacity: 0; } 42%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .l1 { animation: l1 18s linear infinite; }
+    @keyframes l1 { 0%, 26% { stroke-dashoffset: 100; opacity: 1; } 30%, 96% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    .l1d { animation: l1d 18s linear infinite; }
+    @keyframes l1d { 0%, 25.9% { stroke-dashoffset: 0; opacity: 0; } 26% { stroke-dashoffset: 0; opacity: 1; } 30% { stroke-dashoffset: -100; opacity: 1; } 31%, 100% { stroke-dashoffset: -100; opacity: 0; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
-  <rect x="1" y="1" width="798" height="468" rx="22" fill="url(#sea)" stroke="#3a527f"/>
-  <g class="s0"><rect x="36" y="28" width="330" height="54" rx="27" fill="#f0bd68"/><text x="201" y="63" font-size="24" text-anchor="middle" class="b" style="fill:#241a0b">“Make checkout faster”</text></g>
-  <rect x="36" y="108" width="728" height="334" rx="16" fill="#16243f" stroke="#3a527f" stroke-width="2"/>
-  <g class="s1"><text x="72" y="158" font-size="22" class="b owner">Goal</text><text x="234" y="158" font-size="22">Checkout feels fast, for guests too</text></g>
-  <g class="s2"><text x="72" y="212" font-size="22" class="b owner">Not doing</text><text x="234" y="212" font-size="22">A new design</text></g>
-  <g class="s3"><text x="72" y="266" font-size="22" class="b owner">Decisions</text><text x="234" y="266" font-size="22">None yet</text></g>
-  <g class="s4"><text x="72" y="344" font-size="22" class="b agent">Plan</text><text x="234" y="344" font-size="22">Look up all prices at once</text></g>
-  <g class="s5"><text x="72" y="398" font-size="22" class="b agent">Assumptions</text><text x="234" y="398" font-size="22">Carts stay under 50 items</text></g>
-  <line x1="60" y1="300" x2="740" y2="300" stroke="#3a527f" stroke-width="2"/>
-  <g class="s6"><rect x="50" y="132" width="6" height="146" rx="3" fill="#f0bd68"/><text x="736" y="206" font-size="24" text-anchor="end" class="b owner">yours</text><text x="736" y="234" font-size="20" text-anchor="end" class="soft">only you change it</text></g>
-  <g class="s7"><rect x="50" y="320" width="6" height="92" rx="3" fill="#a9c4f5"/><text x="736" y="362" font-size="24" text-anchor="end" class="b agent">the agent’s</text><text x="736" y="390" font-size="20" text-anchor="end" class="soft">it edits freely</text></g>
+  <rect x="1" y="1" width="798" height="498" rx="22" fill="url(#sea)" stroke="#3a527f"/>
+  <rect x="36" y="28" width="330" height="54" rx="27" fill="#f0bd68"/>
+  <text x="201" y="63" font-size="24" text-anchor="middle" class="b ink">“Make checkout faster”</text>
+  <path d="M201,84 V116" fill="none" stroke="#4d6592" stroke-width="3"/>
+  <path class="l0 lit" pathLength="100" d="M201,84 V116" fill="none" stroke="#f0bd68" stroke-width="4"/>
+  <path class="l0d dot" pathLength="100" d="M201,84 V116" fill="none" stroke="#f0bd68" stroke-width="15" stroke-linecap="round"/>
+  <rect x="36" y="118" width="728" height="192" rx="16" fill="#16243f" stroke="#4d6592" stroke-width="2"/>
+  <rect class="st" x="36" y="118" width="728" height="192" rx="16" fill="#f0bd68" fill-opacity=".16" stroke="#f0bd68" stroke-width="3"/>
+  <path d="M201,312 V336" fill="none" stroke="#4d6592" stroke-width="3"/>
+  <path class="l1 lit" pathLength="100" d="M201,312 V336" fill="none" stroke="#a9c4f5" stroke-width="4"/>
+  <path class="l1d dot" pathLength="100" d="M201,312 V336" fill="none" stroke="#a9c4f5" stroke-width="15" stroke-linecap="round"/>
+  <rect x="36" y="338" width="728" height="134" rx="16" fill="#16243f" stroke="#4d6592" stroke-width="2"/>
+  <rect class="ta" x="36" y="338" width="728" height="134" rx="16" fill="#a9c4f5" fill-opacity=".16" stroke="#a9c4f5" stroke-width="3"/>
+  <rect class="r1" x="54" y="135" width="5" height="38" rx="2.5" fill="#f0bd68"/>
+  <text x="74" y="162" font-size="22" class="b owner">Goal</text>
+  <text x="226" y="162" font-size="22">Checkout is fast, for guests too</text>
+  <rect class="r2" x="54" y="193" width="5" height="38" rx="2.5" fill="#f0bd68"/>
+  <text x="74" y="220" font-size="22" class="b owner">Not doing</text>
+  <text x="226" y="220" font-size="22">A new design</text>
+  <rect class="r3" x="54" y="251" width="5" height="38" rx="2.5" fill="#f0bd68"/>
+  <text x="74" y="278" font-size="22" class="b owner">Decisions</text>
+  <text x="226" y="278" font-size="22">None yet</text>
+  <rect class="r4" x="54" y="359" width="5" height="38" rx="2.5" fill="#a9c4f5"/>
+  <text x="74" y="386" font-size="22" class="b agent">Plan</text>
+  <text x="226" y="386" font-size="22">Load all prices together</text>
+  <rect class="r5" x="54" y="415" width="5" height="38" rx="2.5" fill="#a9c4f5"/>
+  <text x="74" y="442" font-size="22" class="b agent">Assumptions</text>
+  <text x="226" y="442" font-size="22">Carts have under 50 items</text>
+  <text x="742" y="208" font-size="24" text-anchor="end" class="b owner">STRATEGY</text>
+  <text x="742" y="236" font-size="20" text-anchor="end" class="soft">what and why</text>
+  <text x="742" y="262" font-size="20" text-anchor="end">you decide</text>
+  <text x="742" y="388" font-size="24" text-anchor="end" class="b agent">TACTICS</text>
+  <text x="742" y="416" font-size="20" text-anchor="end" class="soft">how</text>
+  <text x="742" y="442" font-size="20" text-anchor="end">the agent decides</text>
 </svg>

@@ -1,26 +1,31 @@
 <!-- TEMPLATE: a section of the client AGENTS.md. Delete this comment on write. -->
 # How we work
 
-**Intent → work → ask → answer → updated intent.** If a rule here conflicts with
-anything else, this file wins.
+Every move is one of two kinds, and the kind says who decides.
 
-## Intent
+| | What it is | Who decides |
+|---|---|---|
+| **Strategy** | what we do and why | the owner |
+| **Tactics** | how we do it | the agent |
 
-- Lives in **{{intent_home}}**, one per piece of work. **No written intent, no code**
+If a rule here conflicts with anything else, this file wins.
+
+## Strategy
+
+- **For the whole project:** {{strategy}}.
+- **For one piece of work:** **Goal**, **Not doing** and **Decisions** in its intent. The
+  agent drafts them from the request and never changes them alone.
+- Intents live in **{{intent_home}}**, one per piece of work. **No written intent, no code**
   (`write-the-intent`).
-- **Goal**, **Not doing** and **Decisions** are the owner's: an agent drafts them from
-  the request and never changes them alone. **Plan** and **Assumptions** are the
-  agent's: edit them freely as the work teaches you.
 
 ## The line
 
-> Would Goal, Not doing or a Decision have to change for this move to be right?
+> Does this move change the strategy?
 
-- **No → do it.** Branch, code, doc, test, open the change, move status, reorder the
-  plan. No permission needed, no "shall I go on?".
-- **Yes → ask** (`ask-board`), before the move.
+- **No → tactics: do it.** Branch, code, doc, test, open the change, move status, change the
+  Plan and Assumptions. No permission needed, no "shall I go on?".
+- **Yes → strategy: ask** (`ask-board`), before the move.
 - **Can't tell** → `respond-to-uncertainty`.
-- **Always the owner's here**, whatever the intent says: {{strategic_calls}}.
 
 ## Asking
 

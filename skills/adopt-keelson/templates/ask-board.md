@@ -1,7 +1,7 @@
 ---
 name: ask-board
 description: >-
-  Activate when a move crosses the line and needs the owner, when a subagent returns
+  Activate when a move changes the strategy and needs the owner, when a subagent returns
   ESCALATE, and when the owner has answered. Main session only: a subagent returns
   ESCALATE instead.
 ---
@@ -25,7 +25,9 @@ doesn't depend on them.
 
 ## Take the answer
 
-1. **Write it into the intent's Decisions**, dated, in the owner's words.
+1. **Write it into the intent's Decisions**, dated, in the owner's words. An answer that
+   holds beyond this work also goes into the project's strategy (`AGENTS.md`), so it is
+   asked once.
 2. **Then act**, or resume the agent that escalated. In the other order, a session that
    dies in between leaves work nobody can explain.
 
