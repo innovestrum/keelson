@@ -87,6 +87,8 @@ in your project, and you can change them.
 ## Good to know
 
 - **Your process stays the same.** keelson doesn't change your tracker, tests or code reviews.
+- **Some steps always wait for your yes:** push, merge, publish, delete, send and pay. You can
+  allow some of them for the whole project.
 - **It is a set of rules, not a lock.** An agent can still make a mistake, so keep your
   reviews.
 - **Do you have an older version?** Update the plugin and write “upgrade keelson” in your

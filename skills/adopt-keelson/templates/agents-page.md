@@ -22,10 +22,13 @@ If a rule here conflicts with anything else, this file wins.
 
 > Does this move change the strategy?
 
-- **No → tactics: do it.** Branch, code, doc, test, open the change, move status, change the
-  Plan and Assumptions. No permission needed, no "shall I go on?".
+- **No → tactics: do it.** Branch, code, doc, test, commit, change the Plan and Assumptions.
 - **Yes → strategy: ask** (`ask-board`), before the move.
 - **Can't tell** → `respond-to-uncertainty`.
+
+**Hard to take back → stop for the owner's yes, even when it is tactics:** push, merge,
+publish, deploy, delete, send, pay. Finish the work, show it, then ask. A standing yes counts
+only if the owner wrote it under **Strategy**.
 
 ## Asking
 
