@@ -97,12 +97,10 @@ themes.
   users have installed.
 - **Cut a matching `vX.Y.Z` git tag + GitHub release** per version. Release hygiene, and
   it gives an anchor if the marketplace source is ever pinned to a ref/release channel.
-- **Anthropic's directory follows the `directory` branch, not `main`.** It refuses a plugin
-  folder with `AGENTS.md`, symlinks or any picture, and any skill text that lets an agent
-  push, merge, publish, delete, send or pay without a yes.
-  `.github/workflows/directory.yml` rebuilds the branch from the tag of every GitHub release;
-  never edit it by hand. The listing's short text is `description` in `plugin.json`, the long
-  one is `directory/README.md`.
+- **Anthropic's directory reads `main` as it is.** Its automatic check refuses `AGENTS.md`,
+  animated SVGs, symlinks, changed pictures and changed text that names agent files, so an
+  update goes live only through an appeal in the portal: one per version, and a new push can
+  close it. The listing shows `description` from `plugin.json` and `README.md`.
 - **Updates are manual** on a third-party marketplace (auto-update is off by default):
   `/plugin marketplace update keelson` then `/plugin update keelson`. Cache lives at
   `~/.claude/plugins/cache/<marketplace>/<plugin>/<version>/`; if an update won't take,
