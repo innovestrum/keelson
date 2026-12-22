@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "keelson",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Your AI agent asks you before big decisions, not before every step. It decides how to do the work. When a step would change what you want or why, it stops and brings you a short question with options. After you install it, write \"adopt keelson\" in your project.",
   "author": {
     "name": "InnoVestrum",

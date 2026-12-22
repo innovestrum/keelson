@@ -28,8 +28,9 @@ called throwaway.
    they didn't say or clearly imply is a question, not a sentence. So is a Goal that
    conflicts with the project's strategy.
 3. **Go or ask.** Every Plan move is tactics → start in the same turn; the request was the
-   go-ahead. One that changes the strategy → `ask-board`, quoting that move, and
-   start only the moves that don't depend on the answer.
+   go-ahead, but not for a push, a merge or anything else hard to take back. One that
+   changes the strategy → `ask-board`, quoting that move, and start only the moves that
+   don't depend on the answer.
 
 **Found something outside Goal?** It gets its own intent, or a line to the owner. It never
 quietly grows this one.

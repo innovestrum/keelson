@@ -46,13 +46,14 @@ Each with your suggestion, so "yes" is a complete answer. Ask nothing else.
 
 ## 4 · Verify and hand back
 
-No `{{` left in what you wrote. Then the files, and the three answers as recorded. Suggest
-trying it on the next real request, not on a demo.
+No `{{` left in what you wrote. Then the files, and the three answers as recorded. Say that
+push, merge and the like wait for their yes, and that a standing yes goes under **Strategy**.
+Suggest trying it on the next real request, not on a demo.
 
 ## Upgrade
 
-**From 1.0.0:** replace the page and the three skills with the current templates. *Always the
-owner's here* carries over as `{{strategy}}`; ask only where the strategy is written.
+**From 1.x:** replace the page and the three skills with the current templates and keep the
+three answers. In 1.0.0 the strategy is *Always the owner's here*; ask only where it is written.
 
 **From 0.x:**
 

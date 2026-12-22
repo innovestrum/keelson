@@ -30,6 +30,7 @@ text files in your project, and you can change them.
 
 ## Good to know
 
+- The agent waits for your yes before it pushes, merges, publishes, deletes, sends or pays.
 - It is a set of rules, not a lock. An agent can still make a mistake, so keep your reviews.
 - It is text only. It runs no code of its own and sends no data anywhere.
 - Your tracker, tests and code reviews stay the same.
