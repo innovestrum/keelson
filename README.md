@@ -55,19 +55,24 @@ agent saves your answer in the strategy, so it doesn't ask the same thing again.
 
 ## Install
 
+Run one line in your terminal.
+
 **Claude Code**
 
 ```sh
-/plugin marketplace add innovestrum/keelson
-/plugin install keelson
+claude plugin install keelson --marketplace innovestrum/keelson
 ```
 
-**Codex and other agents that read `SKILL.md`**
+If your Claude Code is older than 2.1.275, write `/plugin marketplace add innovestrum/keelson` in
+the chat, and then `/plugin install keelson`.
+
+**Codex**
 
 ```sh
-git clone https://github.com/innovestrum/keelson
-ln -s "$PWD/keelson/skills/adopt-keelson" ~/.agents/skills/adopt-keelson
+npx skills add innovestrum/keelson -g -a codex
 ```
+
+For another agent that reads `SKILL.md`, put its name in place of `codex`.
 
 Open your project, write **“adopt keelson”** to the agent, and answer three questions:
 
