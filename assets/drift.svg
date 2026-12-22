@@ -8,34 +8,34 @@
     </linearGradient>
   </defs>
   <style>
-    /* Text never moves or hides. Base styles are the final frame; every animation shares one 18s loop. */
+    /* Text never moves or hides. Base styles are the final frame; every animation shares one 16.6s loop. */
     text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f3f7fc; }
     .soft { fill: #b9c8e2; } .owner { fill: #f0bd68; } .agent { fill: #a9c4f5; } .drift { fill: #ff9d8c; } .ok { fill: #8ee0bb; } .ink { fill: #241a0b; }
     .b { font-weight: 700; }
     .lit { stroke-dasharray: 100 100; }
     .dot { stroke-dasharray: 0.1 200; opacity: 0; }
-    .turn { animation: turn 18s linear infinite; }
-    @keyframes turn { 0%, 16% { opacity: 0; } 19%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .late { animation: late 18s linear infinite; }
-    @keyframes late { 0%, 44% { opacity: 0; } 47%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .q { animation: q 18s linear infinite; }
-    @keyframes q { 0%, 17% { opacity: 0; } 20%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .ans { animation: ans 18s linear infinite; }
-    @keyframes ans { 0%, 26% { opacity: 0; } 29%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .home { animation: home 18s linear infinite; }
-    @keyframes home { 0%, 54% { opacity: 0; } 57%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .turn { animation: turn 16.6s linear infinite; }
+    @keyframes turn { 0%, 17.35% { opacity: 0; } 20.6%, 95.66% { opacity: 1; } 100% { opacity: 0; } }
+    .late { animation: late 16.6s linear infinite; }
+    @keyframes late { 0%, 47.71% { opacity: 0; } 50.96%, 95.66% { opacity: 1; } 100% { opacity: 0; } }
+    .q { animation: q 16.6s linear infinite; }
+    @keyframes q { 0%, 18.43% { opacity: 0; } 21.69%, 95.66% { opacity: 1; } 100% { opacity: 0; } }
+    .ans { animation: ans 16.6s linear infinite; }
+    @keyframes ans { 0%, 28.19% { opacity: 0; } 31.45%, 95.66% { opacity: 1; } 100% { opacity: 0; } }
+    .home { animation: home 16.6s linear infinite; }
+    @keyframes home { 0%, 58.55% { opacity: 0; } 61.81%, 95.66% { opacity: 1; } 100% { opacity: 0; } }
     .end1 { transform: rotate(17.45deg); }
     .wake1 { stroke-dasharray: 648.65; }
-    .ship1 { animation: ship1 18s linear infinite; }
-    @keyframes ship1 { 0% { opacity: 0; transform: translate(-636px, -98px) rotate(0deg); } 3% { opacity: 1; transform: translate(-636px, -98px) rotate(0deg); } 16% { transform: translate(-400px, -98px) rotate(0deg); } 17% { transform: translate(-400px, -98px) rotate(8.53deg); } 24% { transform: translate(-280px, -80px) rotate(8.53deg); } 25% { transform: translate(-280px, -80px) rotate(14.42deg); } 33% { transform: translate(-140px, -44px) rotate(14.42deg); } 34% { transform: translate(-140px, -44px) rotate(17.45deg); } 43% { transform: translate(0px, 0px) rotate(17.45deg); } 96% { opacity: 1; transform: translate(0px, 0px) rotate(17.45deg); } 100% { opacity: 0; transform: translate(0px, 0px) rotate(17.45deg); } }
-    .wake1 { animation: wake1 18s linear infinite; }
-    @keyframes wake1 { 0%, 3% { stroke-dashoffset: 648.65; opacity: 1; } 16% { stroke-dashoffset: 412.65; opacity: 1; } 24% { stroke-dashoffset: 291.31; opacity: 1; } 33% { stroke-dashoffset: 146.75; opacity: 1; } 43% { stroke-dashoffset: 0; opacity: 1; } 96% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    .ship1 { animation: ship1 16.6s linear infinite; }
+    @keyframes ship1 { 0% { opacity: 0; transform: translate(-636px, -98px) rotate(0deg); } 3.25% { opacity: 1; transform: translate(-636px, -98px) rotate(0deg); } 17.35% { transform: translate(-400px, -98px) rotate(0deg); } 18.43% { transform: translate(-400px, -98px) rotate(8.53deg); } 26.02% { transform: translate(-280px, -80px) rotate(8.53deg); } 27.11% { transform: translate(-280px, -80px) rotate(14.42deg); } 35.78% { transform: translate(-140px, -44px) rotate(14.42deg); } 36.87% { transform: translate(-140px, -44px) rotate(17.45deg); } 46.63% { transform: translate(0px, 0px) rotate(17.45deg); } 95.66% { opacity: 1; transform: translate(0px, 0px) rotate(17.45deg); } 100% { opacity: 0; transform: translate(0px, 0px) rotate(17.45deg); } }
+    .wake1 { animation: wake1 16.6s linear infinite; }
+    @keyframes wake1 { 0%, 3.25% { stroke-dashoffset: 648.65; opacity: 1; } 17.35% { stroke-dashoffset: 412.65; opacity: 1; } 26.02% { stroke-dashoffset: 291.31; opacity: 1; } 35.78% { stroke-dashoffset: 146.75; opacity: 1; } 46.63% { stroke-dashoffset: 0; opacity: 1; } 95.66% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
     .end2 { transform: rotate(-0deg); }
     .wake2 { stroke-dasharray: 636.01; }
-    .ship2 { animation: ship2 18s linear infinite; }
-    @keyframes ship2 { 0% { opacity: 0; transform: translate(-636px, 0px) rotate(0deg); } 3% { opacity: 1; transform: translate(-636px, 0px) rotate(0deg); } 16% { transform: translate(-400px, 0px) rotate(0deg); } 33% { transform: translate(-400px, 0.01px) rotate(0deg); } 34% { transform: translate(-400px, 0.01px) rotate(-0deg); } 53% { transform: translate(0px, 0px) rotate(-0deg); } 96% { opacity: 1; transform: translate(0px, 0px) rotate(-0deg); } 100% { opacity: 0; transform: translate(0px, 0px) rotate(-0deg); } }
-    .wake2 { animation: wake2 18s linear infinite; }
-    @keyframes wake2 { 0%, 3% { stroke-dashoffset: 636.01; opacity: 1; } 16% { stroke-dashoffset: 400.01; opacity: 1; } 33% { stroke-dashoffset: 400; opacity: 1; } 53% { stroke-dashoffset: 0; opacity: 1; } 96% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    .ship2 { animation: ship2 16.6s linear infinite; }
+    @keyframes ship2 { 0% { opacity: 0; transform: translate(-636px, 0px) rotate(0deg); } 3.25% { opacity: 1; transform: translate(-636px, 0px) rotate(0deg); } 17.35% { transform: translate(-400px, 0px) rotate(0deg); } 35.78% { transform: translate(-400px, 0.01px) rotate(0deg); } 36.87% { transform: translate(-400px, 0.01px) rotate(-0deg); } 57.47% { transform: translate(0px, 0px) rotate(-0deg); } 95.66% { opacity: 1; transform: translate(0px, 0px) rotate(-0deg); } 100% { opacity: 0; transform: translate(0px, 0px) rotate(-0deg); } }
+    .wake2 { animation: wake2 16.6s linear infinite; }
+    @keyframes wake2 { 0%, 3.25% { stroke-dashoffset: 636.01; opacity: 1; } 17.35% { stroke-dashoffset: 400.01; opacity: 1; } 35.78% { stroke-dashoffset: 400; opacity: 1; } 57.47% { stroke-dashoffset: 0; opacity: 1; } 95.66% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <rect x="1" y="1" width="798" height="478" rx="22" fill="url(#sea)" stroke="#3a527f"/>
