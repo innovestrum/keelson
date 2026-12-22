@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470" role="img" aria-labelledby="t d">
+  <title id="t">Drift, without keelson and with it</title>
+  <desc id="d">Two ships set out for the same goal. Without keelson, the first drops guest orders on its own, turns off course, and the owner finds out at review. With keelson, the second stops at the same point, asks the owner, hears no, and sails on to the goal.</desc>
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#1d2e51"/>
+      <stop offset="1" stop-color="#0f1c34"/>
+    </linearGradient>
+  </defs>
+  <style>
+    /* Base styles are the final frame; every animation shares one 13s loop. */
+    text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f3f7fc; }
+    .soft { fill: #b9c8e2; } .owner { fill: #f0bd68; } .agent { fill: #a9c4f5; } .drift { fill: #ff9d8c; } .ok { fill: #8ee0bb; }
+    .b { font-weight: 700; }
+    .ship1 { animation: ship1 13s linear infinite; }
+    @keyframes ship1 { 0%, 3% { transform: translate(-636px, -98px) rotate(0deg); } 22% { transform: translate(-400px, -98px) rotate(0deg); } 23.2% { transform: translate(-400px, -98px) rotate(8.53deg); } 32% { transform: translate(-280px, -80px) rotate(8.53deg); } 33.2% { transform: translate(-280px, -80px) rotate(14.42deg); } 44% { transform: translate(-140px, -44px) rotate(14.42deg); } 45.2% { transform: translate(-140px, -44px) rotate(17.45deg); } 56% { transform: translate(0px, 0px) rotate(17.45deg); } 100% { transform: translate(0, 0) rotate(17.45deg); } }
+    .wake1 { animation: wake1 13s linear infinite; }
+    @keyframes wake1 { 0%, 3% { stroke-dashoffset: 648.65; } 22% { stroke-dashoffset: 412.65; } 32% { stroke-dashoffset: 291.31; } 44% { stroke-dashoffset: 146.75; } 56% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 0; } }
+    .ship1-end { transform: rotate(17.45deg); }
+    .wake1 { stroke-dasharray: 648.65; }
+    .ship2 { animation: ship2 13s linear infinite; }
+    @keyframes ship2 { 0%, 3% { transform: translate(-636px, 0px) rotate(0deg); } 22% { transform: translate(-400px, 0px) rotate(0deg); } 43% { transform: translate(-400px, 0.01px) rotate(0deg); } 44.2% { transform: translate(-400px, 0.01px) rotate(-0deg); } 72% { transform: translate(0px, 0px) rotate(-0deg); } 100% { transform: translate(0, 0) rotate(-0deg); } }
+    .wake2 { animation: wake2 13s linear infinite; }
+    @keyframes wake2 { 0%, 3% { stroke-dashoffset: 636.01; } 22% { stroke-dashoffset: 400.01; } 43% { stroke-dashoffset: 400; } 72% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 0; } }
+    .ship2-end { transform: rotate(-0deg); }
+    .wake2 { stroke-dasharray: 636.01; }
+    .loop { animation: loop 13s linear infinite; }
+    @keyframes loop { 0% { opacity: 0; } 2%, 97% { opacity: 1; } 100% { opacity: 0; } }
+    .turn { animation: turn 13s linear infinite; }
+    @keyframes turn { 0%, 22% { opacity: 0; transform: translate(0, 8px); } 24.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+    .late { animation: late 13s linear infinite; }
+    @keyframes late { 0%, 57% { opacity: 0; transform: translate(0, 8px); } 59.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+    .ask1 { animation: ask1 13s linear infinite; }
+    @keyframes ask1 { 0%, 23% { opacity: 0; transform: translate(0, 8px); } 25.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+    .ask2 { animation: ask2 13s linear infinite; }
+    @keyframes ask2 { 0%, 34% { opacity: 0; transform: translate(0, 8px); } 36.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+    .home { animation: home 13s linear infinite; }
+    @keyframes home { 0%, 72% { opacity: 0; transform: translate(0, 0px); } 74.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+    .line { animation: line 13s linear infinite; }
+    @keyframes line { 0%, 22.5% { stroke-dashoffset: 52; } 25%, 100% { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="1" y="1" width="798" height="468" rx="22" fill="url(#sea)" stroke="#3a527f"/>
+  <text x="36" y="52" font-size="24" class="b">Without keelson</text>
+  <line x1="64" y1="118" x2="716" y2="118" stroke="#7d93bf" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <circle cx="64" cy="118" r="6" fill="#7d93bf"/>
+  <circle cx="740" cy="118" r="17" fill="none" stroke="#8ee0bb" stroke-width="3"/>
+  <circle cx="740" cy="118" r="6" fill="#8ee0bb"/>
+  <text x="740" y="90" font-size="20" text-anchor="middle" class="ok">goal</text>
+  <text x="64" y="150" font-size="20" class="soft">your plan</text>
+  <polyline class="wake1" points="64,118 300,118 420,136 560,172 700,216" fill="none" stroke="#ff9d8c" stroke-width="4" stroke-linejoin="round"/>
+  <g class="turn"><circle cx="300" cy="118" r="7" fill="#ff9d8c"/><text x="300" y="92" font-size="22" text-anchor="middle" class="drift">drops guest orders to be faster</text></g>
+  <g class="late"><path d="M740,146 V206" stroke="#ff9d8c" stroke-width="3" stroke-dasharray="6 6"/><text x="560" y="222" font-size="22" text-anchor="end" class="drift">you find out at review</text></g>
+  <g transform="translate(700 216)"><g class="loop"><g class="ship1 ship1-end"><path d="M-22,-10 C-8,-14 10,-11 25,0 C10,11 -8,14 -22,10 C-19,4 -19,-4 -22,-10 Z" fill="#dfe7f5" stroke="#7d93bf" stroke-width="2.5" stroke-linejoin="round"/></g></g></g>
+  <line x1="36" y1="248" x2="764" y2="248" stroke="#3a527f" stroke-width="2"/>
+  <text x="36" y="292" font-size="24" class="b">With keelson</text>
+  <line x1="64" y1="392" x2="716" y2="392" stroke="#7d93bf" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <circle cx="64" cy="392" r="6" fill="#7d93bf"/>
+  <circle cx="740" cy="392" r="17" fill="none" stroke="#8ee0bb" stroke-width="3"/>
+  <circle cx="740" cy="392" r="6" fill="#8ee0bb"/>
+  <text x="740" y="364" font-size="20" text-anchor="middle" class="ok">goal</text>
+  <polyline class="wake2" points="64,392 700,392" fill="none" stroke="#a9c4f5" stroke-width="4"/>
+  <line class="line" x1="300" y1="378" x2="300" y2="326" stroke="#f0bd68" stroke-width="3" stroke-dasharray="52"/>
+  <circle cx="300" cy="392" r="7" fill="#f0bd68" class="ask1"/>
+  <g class="ask1"><circle cx="300" cy="298" r="27" fill="#f0bd68"/><text x="300" y="305" font-size="20" text-anchor="middle" class="b" style="fill:#241a0b">you</text>
+    <text x="342" y="296" font-size="22" class="agent">“Can I drop guest orders?”</text></g>
+  <g class="ask2"><text x="342" y="328" font-size="22" class="owner b">“No, keep them.”</text></g>
+  <g transform="translate(700 392)"><g class="loop"><g class="ship2 ship2-end"><path d="M-22,-10 C-8,-14 10,-11 25,0 C10,11 -8,14 -22,10 C-19,4 -19,-4 -22,-10 Z" fill="#dfe7f5" stroke="#7d93bf" stroke-width="2.5" stroke-linejoin="round"/><path d="M-14,0 H15" stroke="#e7b15a" stroke-width="5" stroke-linecap="round" class="ship-keelson"/></g></g></g>
+  <g class="home"><circle cx="740" cy="392" r="17" fill="#8ee0bb"/><path d="M734.5,392.5 l4,4.5 l7.5,-9" fill="none" stroke="#0f1c34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="700" y="438" font-size="22" text-anchor="end" class="ok home">one short stop, then straight to the goal</text>
+</svg>

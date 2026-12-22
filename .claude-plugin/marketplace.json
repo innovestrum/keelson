@@ -11,9 +11,9 @@
         "source": "url",
         "url": "https://github.com/innovestrum/keelson.git"
       },
-      "description": "Port a disciplined, issue-driven agentic flow into any repo and any project-management tracker. Establisher skill + standalone quality-gate skill + portable lifecycle pack.",
+      "description": "Teaches an AI agent to tell its calls from yours: it makes its own without asking and brings you the rest before anything is built.",
       "license": "MIT",
-      "keywords": ["agentic-workflow", "issue-driven", "tracker-agnostic", "agents-md"]
+      "keywords": ["ai-agents", "human-in-the-loop", "spec-drift", "agents-md"]
     }
   ]
 }
