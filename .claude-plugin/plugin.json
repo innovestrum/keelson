@@ -1,8 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "keelson",
-  "version": "1.1.0",
-  "description": "Rules that help an AI agent know when to ask you. Strategy is what we do and why: you decide. Tactics is how: the agent decides. The strategy is written down before the code, and a step that changes it comes to you as a question. Three questions to set up.",
+  "version": "1.1.1",
+  "description": "Your AI agent asks you before big decisions, not before every step. It decides how to do the work. When a step would change what you want or why, it stops and brings you a short question with options. After you install it, write \"adopt keelson\" in your project.",
   "author": {
     "name": "InnoVestrum",
     "url": "https://github.com/innovestrum"
@@ -15,11 +15,12 @@
     "human-in-the-loop",
     "strategy",
     "tactics",
-    "spec-drift",
     "escalation",
     "agents-md",
     "skills",
     "claude-code",
     "codex"
-  ]
+  ],
+  "supportUrl": "https://github.com/innovestrum/keelson/issues",
+  "documentationUrl": "https://github.com/innovestrum/keelson#readme"
 }

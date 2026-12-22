@@ -1,0 +1,47 @@
+name: directory branch
+
+on:
+  release:
+    types: [released]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to build from
+        required: true
+
+permissions:
+  contents: write
+
+concurrency: directory-branch
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      TAG: ${{ inputs.tag || github.event.release.tag_name }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: refs/tags/${{ env.TAG }}
+          fetch-depth: 0
+      - name: Check that the tag matches the plugin version
+        run: test "$TAG" = "v$(jq -r .version .claude-plugin/plugin.json)"
+      - run: directory/build.sh "$RUNNER_TEMP/plugin"
+      - name: Commit the result to the directory branch
+        env:
+          GIT_AUTHOR_NAME: github-actions[bot]
+          GIT_AUTHOR_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
+          GIT_INDEX_FILE: ${{ runner.temp }}/index
+        run: |
+          git --work-tree="$RUNNER_TEMP/plugin" add -A
+          tree=$(git write-tree)
+          parent=$(git rev-parse -q --verify refs/remotes/origin/directory || true)
+          if [ -n "$parent" ] && [ "$tree" = "$(git rev-parse "$parent^{tree}")" ]; then
+            echo "Nothing changed for the directory."
+            exit 0
+          fi
+          commit=$(git commit-tree "$tree" ${parent:+-p "$parent"} -m "keelson $TAG, built from $(git rev-parse HEAD)")
+          git push origin "$commit:refs/heads/directory"

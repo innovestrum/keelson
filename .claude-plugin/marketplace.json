@@ -11,9 +11,9 @@
         "source": "url",
         "url": "https://github.com/innovestrum/keelson.git"
       },
-      "description": "Rules that help an AI agent know when to ask you: you decide the strategy, the agent decides the tactics.",
+      "description": "Your AI agent asks you before big decisions, not before every step. You decide the strategy, the agent decides the tactics.",
       "license": "MIT",
-      "keywords": ["ai-agents", "human-in-the-loop", "spec-drift", "agents-md"]
+      "keywords": ["ai-agents", "human-in-the-loop", "strategy", "agents-md"]
     }
   ]
 }
