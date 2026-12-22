@@ -21,7 +21,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch --depth 1 origin tag "$TAG"
           git rm -rq .
-          git checkout "$TAG" -- .claude-plugin/plugin.json skills LICENSE directory/README.md directory/drift.png
+          git checkout "$TAG" -- .claude-plugin/plugin.json skills LICENSE directory/README.md
           git mv directory/* .
           git commit -m "keelson $TAG"
           git push
