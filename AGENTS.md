@@ -1,18 +1,21 @@
 # AGENTS.md — working on keelson itself
 
-keelson answers one question for any repo: **whose call is this?** The **intent** is
-written before the code, the agent makes every move inside **the line**, and a move that
-would change the intent **escalates** to the owner. One skill, `adopt-keelson`, asks three
+keelson sorts every move an agent makes into two categories. **Strategy** is what we do and
+why: the owner decides. **Tactics** is how: the agent decides. The strategy sets **the
+line** between them, so it is written down before the code (the **intent**), and a move that
+would change it **escalates** to the owner. One skill, `adopt-keelson`, asks three
 questions and writes one `AGENTS.md` page and three skills into the client repo. This file
 governs work **on keelson**; it is not the page the skill writes.
 
 ## What belongs here
 
-- **Only what those three ideas can't work without.** How to write code, run CI, move
+- **Strategy and tactics are the root idea; name them in every text.** 1.0.0 dropped the
+  words to be simpler, and readers could no longer see what sets the line.
+- **Only what the idea can't work without.** How to write code, run CI, move
   statuses, review designs or schedule agents is the client's own process. It was here
   through 0.6.0 and buried the idea.
 - **Three interview questions, one placeholder each** (`{{intent_home}}`,
-  `{{strategic_calls}}`, `{{ask_channel}}`). A fourth one, or a fourth skill, needs the
+  `{{strategy}}`, `{{ask_channel}}`). A fourth one, or a fourth skill, needs the
   owner's yes.
 - **No tracker, subagents or CI assumed.** Name the action, never a tool's command.
 - **cruiso is where ideas get tried, not a spec to mirror.** Its harness is meant to outgrow
@@ -71,8 +74,15 @@ symlinks, so the code rules bind whatever code it grows (scripts, checks).
 The README explains with pictures, so `assets/*.svg` are the one exception to
 Mermaid-first. They are hand-editable, animated with CSS only: GitHub shows them through `<img>`,
 where scripts and web fonts don't run. Each carries its own background, so it works in both
-themes. **The styles without animation are the final frame**: that is what reduced-motion
-readers and non-animating viewers get. Amber is the owner, blue the agent, coral drift.
+themes.
+
+- **Text never moves, fades or hides**, so a reader can stop and think at any moment. Only
+  highlights, links and the ships move, one step at a time, and the finished picture stays
+  for at least 6 seconds.
+- **The styles without animation are the final frame**: that is what reduced-motion readers
+  and non-animating viewers get.
+- Amber is strategy and the owner, blue is tactics and the agent, coral is drift.
+- **README and picture text is B1–B2 English**: short sentences, common words, no idioms.
 
 ## Distribution & updates (read before "fixing" an install)
 

@@ -11,7 +11,7 @@
         "source": "url",
         "url": "https://github.com/innovestrum/keelson.git"
       },
-      "description": "Teaches an AI agent to tell its calls from yours: it makes its own without asking and brings you the rest before anything is built.",
+      "description": "Rules that help an AI agent know when to ask you: you decide the strategy, the agent decides the tactics.",
       "license": "MIT",
       "keywords": ["ai-agents", "human-in-the-loop", "spec-drift", "agents-md"]
     }
