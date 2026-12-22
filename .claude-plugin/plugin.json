@@ -1,8 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "keelson",
-  "version": "0.6.0",
-  "description": "Establish a disciplined, issue-driven agentic operating model in any repo, against any tracker (GitHub, GitLab, Jira, Linear, or any API/CLI/MCP). The adopt-keelson skill interviews you and writes a tracker-agnostic AGENTS.md plus a selectable lifecycle skill-pack; the tune-gates skill establishes or refines the quality gates standalone. Optional delegate-roles writes subagent role definitions with an escalate-to-orchestrator contract. The run-the-milestone coordinator keeps parallel implementers busy and batches every question into one ledger.",
+  "version": "0.7.0",
+  "description": "Keep AI agents fast and on course in any repo: the intent is written before the code, the agent makes every move that fits it, and a move that would change it comes to you as a question. The adopt-keelson skill asks three questions and writes one AGENTS.md page plus three short skills. Optional extras: an issue loop for any tracker (GitHub, GitLab, Jira, Linear), quality gates (tune-gates), milestones, subagent roles, doc care.",
   "author": {
     "name": "InnoVestrum",
     "url": "https://github.com/innovestrum"

@@ -43,4 +43,4 @@ notes — name the action here, run them there.
 
 ## Done here
 CI green and the gates settled → stop. The merge, the recap and the close-out belong to
-track-status — the orchestrator's moves when the loop is delegated (`AGENTS.md` §10).
+track-status — the orchestrator's moves when the loop is delegated (`AGENTS.md` → Delegation).

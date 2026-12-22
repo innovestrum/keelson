@@ -1,7 +1,7 @@
 ---
 name: product-quorum
 description: >-
-  Activate (orchestrator only, delegate-roles adopted) when an {{issue}} needs a product ×
+  Activate (orchestrator only, with subagent roles) when an {{issue}} needs a product ×
   engineering view before anyone builds — root cause, options, the owner's decisions.
   A product lead and an engineer analyse it independently, cross-examine, rebut, and
   converge on options + a recommendation. Analysis only; not for implementation.
@@ -43,7 +43,7 @@ and numbers.
    **Don't invent agreement that isn't in the exchange.**
 
 Cap each output (a few hundred words) so the later rounds stay readable. The owner decisions
-go into the question ledger (run-the-milestone); the implementer is dispatched only after
+go to `ask-board`; the implementer is dispatched only after
 the user picks.
 
 *(On Claude Code a `Workflow` script can run these rounds deterministically; the procedure

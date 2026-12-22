@@ -3,7 +3,7 @@ name: carve-out-followup
 description: >-
   Activate mid-task when scope outside the current {{issue}} surfaces — the {{change}}
   shouldn't grow, but the gap rots if untracked. Files a new {{issue}} instead of
-  widening this one. Distinct from frame-the-change (a {{change}} the user asked for
+  widening this one. Distinct from write-the-intent (a {{change}} the user asked for
   now) and respond-to-uncertainty (resolve, don't defer).
 ---
 

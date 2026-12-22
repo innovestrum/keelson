@@ -16,7 +16,7 @@ code.
   cache is not a fresh run — say so.
 - Bound every run; on expiry return `hung at <step>`.
 - Toolchain traps per gate (a separate format vs lint gate, a wrapper that exits 0 when
-  the tool is missing) are in `AGENTS.md` §3.
+  the tool is missing) are in `AGENTS.md` → Branch & change rules.
 
 Return only:
 

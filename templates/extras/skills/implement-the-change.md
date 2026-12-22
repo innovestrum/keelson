@@ -1,17 +1,16 @@
 ---
 name: implement-the-change
 description: >-
-  Activate after plan-the-work posts the plan. Proceed immediately when the plan is
-  mechanical; escalate and wait for an ack only if plan-the-work flagged a strategic call (open
-  question, new dependency, ADR, scope split, ambiguity). Chains to open-the-change once
-  the work is green.
+  Activate once write-the-intent has a Plan whose moves stay inside the line. A move that
+  crosses it waits for the owner's answer; the rest start now. Chains to open-the-change
+  once the work is green.
 ---
 
-Plan is posted. Write the {{change}} in {{isolation}}, scoped to exactly what the
+The intent is written. Write the {{change}} in {{isolation}}, scoped to exactly what the
 {{issue}} asked for. The rules below are what an agent gets wrong without being told.
 
 1. **Work in {{isolation}}.** Before the first edit, enter it — creating it per
-   `{{branch_pattern}}` if plan-the-work didn't. Every write (code, docs, ADRs) for this
+   `{{branch_pattern}}` if it doesn't exist yet. Every write (code, docs, ADRs) for this
    {{issue}} lands there; the primary checkout stays clean on `{{default_branch}}`.
 2. **Code → doc → tests, same {{change}}.** A {{change}} that ships behaviour without the
    doc and test that prove it is incomplete — don't defer either to a follow-up.

@@ -1,6 +1,7 @@
 # Tracker notes
 
-Per-tracker traps, bindings, and endpoints only — the non-obvious things an agent
+Used by the extras; the core needs no tracker. Per-tracker traps, bindings, and
+endpoints only — the non-obvious things an agent
 that already knows `gh`/`glab`/the tracker's MCP would still get wrong. The
 establisher folds the **chosen** tracker's section into the client `AGENTS.md`
 (`## Tracker notes`); the lifecycle skills name actions in plain language

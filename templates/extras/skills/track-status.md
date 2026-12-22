@@ -5,7 +5,7 @@ description: >-
   of work finishes — including admin/infra ops that bypass a {{change}} (CLI calls,
   console clicks). Sets the {{status_field}} and, at close, ticks acceptance with
   evidence. Also owns the merge + recap once a {{change}} is green and gated.
-  plan-the-work and open-the-change call this; it never starts run-the-milestone.
+  write-the-intent and open-the-change lead here; it never starts run-the-milestone.
 ---
 
 The {{board}}'s {{status_field}} is the source of truth for where an {{issue}} stands —
@@ -14,7 +14,7 @@ each lifecycle moment, and **close out** with evidence when the work is actually
 
 ## Move the column
 Set `{{status_field}}` at the moment the state changes, not in a batch afterwards:
-- plan posted → **{{status.planning}}**
+- intent written → **{{status.planning}}**
 - work started / {{change}} opened → **{{status.in_progress}}** (for *every* {{issue}}
   the {{change}} links, not just the first)
 - {{change}} in review → **{{status.in_review}}**
@@ -27,11 +27,11 @@ one on the {{board}} rather than forcing the closest wrong one.
 
 ## Merge and recap
 When the {{change}} is green and its gates have settled:
-- **Merge yourself, unless it needs an ack first** — then ask (batched in the ledger) and
+- **Merge yourself, unless it needs an ack first** — then ask (`ask-board`) and
   merge on the answer: the hand-back lists ack items (an artifact to judge — pass its link
   and the region in words, never open the image yourself — or the body's open questions), an
   ADR is *Proposed*, the diff touches `{{frozen_paths}}`, or the user asked to review it.
-- **You are the doc-update reviewer** (`AGENTS.md` §5): map the diff's areas to the docs
+- **You are the doc-update reviewer** (`AGENTS.md` → Docs & decisions): map the diff's areas to the docs
   they should touch, compare with the hand-back's docs list; a gap goes back to the
   implementer before merge, not into a follow-up.
 - **Merge per `{{merge_style}}` as its own step.** Clean up, comment or close only after the

@@ -12,7 +12,7 @@ same-context review shares the author's blind spots, so judge the artifact fresh
 never the author's reasoning.
 
 - Run the gate skill the dispatch names; its self-heal vs escalate rules are yours.
-- Self-heals land on the {{change}}'s branch; structural findings → `ESCALATE` (§10).
+- Self-heals land on the {{change}}'s branch; structural findings → `ESCALATE` (`AGENTS.md` → Asking).
 - Escalate-only gates (parity) self-heal nothing.
 
 Return `{gate, self-heals (file:line, before → after, why), escalations (both sides

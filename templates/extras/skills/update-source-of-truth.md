@@ -3,7 +3,7 @@ name: update-source-of-truth
 description: >-
   Activate when a NEW or CHANGED canonical element needs syncing into
   {{source_of_truth}}, or when the user wants to plan one before authoring it
-  externally. Hands off through frame-the-change → plan-the-work →
+  externally. Hands off through write-the-intent →
   implement-the-change. Distinct from source-sync-gate (audits an already-merged
   {{source_of_truth}} against implementation) — this brings the element in.
 ---
@@ -34,8 +34,8 @@ Neither applies → abort and clarify.
   full-bundle smell, not a delta — escalate, don't auto-handle it.
 
 ## 3. Hand off — don't bypass the loop
-End with a tracked {{issue}} + plan, then continue the normal chain (frame-the-change →
-plan-the-work → implement-the-change) rather than auto-applying the sync. If the
+End with a written intent, then continue the normal chain (write-the-intent →
+implement-the-change) rather than auto-applying the sync. If the
 canonical schema itself grew a new category, reconcile the docs under `{{docs_root}}` in
 the same {{change}} (sync-docs).
 
