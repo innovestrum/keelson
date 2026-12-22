@@ -78,7 +78,7 @@ themes.
 
 - **Text never moves, fades or hides**, so a reader can stop and think at any moment. Only
   highlights, links and the ships move, one step at a time, and the finished picture stays
-  for at least 6 seconds.
+  for at least 5 seconds.
 - **The styles without animation are the final frame**: that is what reduced-motion readers
   and non-animating viewers get.
 - Amber is strategy and the owner, blue is tactics and the agent, coral is drift.

@@ -8,54 +8,54 @@
     </linearGradient>
   </defs>
   <style>
-    /* Text never moves or hides. Base styles are the final frame; every animation shares one 22s loop. */
+    /* Text never moves or hides. Base styles are the final frame; every animation shares one 20.4s loop. */
     text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f3f7fc; }
     .soft { fill: #b9c8e2; } .owner { fill: #f0bd68; } .agent { fill: #a9c4f5; } .drift { fill: #ff9d8c; } .ok { fill: #8ee0bb; } .ink { fill: #241a0b; }
     .b { font-weight: 700; }
     .lit { stroke-dasharray: 100 100; }
     .dot { stroke-dasharray: 0.1 200; opacity: 0; }
-    .ln { animation: ln 22s linear infinite; }
-    @keyframes ln { 0%, 3% { stroke-dashoffset: 100; opacity: 1; } 12%, 96% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-    .in { animation: in 22s linear infinite; }
-    @keyframes in { 0%, 12% { opacity: 0; } 15%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .out { animation: out 22s linear infinite; }
-    @keyframes out { 0%, 46% { opacity: 0; } 49%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .no { animation: no 22s linear infinite; }
-    @keyframes no { 0%, 26% { opacity: 0; } 29%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .yes { animation: yes 22s linear infinite; }
-    @keyframes yes { 0%, 57% { opacity: 0; } 60%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .k0 { animation: k0 22s linear infinite; }
-    @keyframes k0 { 0%, 19% { stroke-dashoffset: 100; opacity: 1; } 25%, 96% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-    .k0d { animation: k0d 22s linear infinite; }
-    @keyframes k0d { 0%, 18.9% { stroke-dashoffset: 0; opacity: 0; } 19% { stroke-dashoffset: 0; opacity: 1; } 25% { stroke-dashoffset: -100; opacity: 1; } 26%, 100% { stroke-dashoffset: -100; opacity: 0; } }
-    .c0 { animation: c0 22s linear infinite; }
-    @keyframes c0 { 0%, 17% { opacity: 0; } 20%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .v0 { animation: v0 22s linear infinite; }
-    @keyframes v0 { 0%, 25% { opacity: 0; } 28%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .k1 { animation: k1 22s linear infinite; }
-    @keyframes k1 { 0%, 28% { stroke-dashoffset: 100; opacity: 1; } 34%, 96% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-    .k1d { animation: k1d 22s linear infinite; }
-    @keyframes k1d { 0%, 27.9% { stroke-dashoffset: 0; opacity: 0; } 28% { stroke-dashoffset: 0; opacity: 1; } 34% { stroke-dashoffset: -100; opacity: 1; } 35%, 100% { stroke-dashoffset: -100; opacity: 0; } }
-    .c1 { animation: c1 22s linear infinite; }
-    @keyframes c1 { 0%, 26% { opacity: 0; } 29%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .v1 { animation: v1 22s linear infinite; }
-    @keyframes v1 { 0%, 34% { opacity: 0; } 37%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .k2 { animation: k2 22s linear infinite; }
-    @keyframes k2 { 0%, 37% { stroke-dashoffset: 100; opacity: 1; } 43%, 96% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-    .k2d { animation: k2d 22s linear infinite; }
-    @keyframes k2d { 0%, 36.9% { stroke-dashoffset: 0; opacity: 0; } 37% { stroke-dashoffset: 0; opacity: 1; } 43% { stroke-dashoffset: -100; opacity: 1; } 44%, 100% { stroke-dashoffset: -100; opacity: 0; } }
-    .c2 { animation: c2 22s linear infinite; }
-    @keyframes c2 { 0%, 35% { opacity: 0; } 38%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .v2 { animation: v2 22s linear infinite; }
-    @keyframes v2 { 0%, 43% { opacity: 0; } 46%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .k3 { animation: k3 22s linear infinite; }
-    @keyframes k3 { 0%, 51% { stroke-dashoffset: 100; opacity: 1; } 57%, 96% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-    .k3d { animation: k3d 22s linear infinite; }
-    @keyframes k3d { 0%, 50.9% { stroke-dashoffset: 0; opacity: 0; } 51% { stroke-dashoffset: 0; opacity: 1; } 57% { stroke-dashoffset: -100; opacity: 1; } 58%, 100% { stroke-dashoffset: -100; opacity: 0; } }
-    .c3 { animation: c3 22s linear infinite; }
-    @keyframes c3 { 0%, 49% { opacity: 0; } 52%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .v3 { animation: v3 22s linear infinite; }
-    @keyframes v3 { 0%, 57% { opacity: 0; } 60%, 96% { opacity: 1; } 100% { opacity: 0; } }
+    .ln { animation: ln 20.4s linear infinite; }
+    @keyframes ln { 0%, 3.24% { stroke-dashoffset: 100; opacity: 1; } 12.94%, 95.69% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    .in { animation: in 20.4s linear infinite; }
+    @keyframes in { 0%, 12.94% { opacity: 0; } 16.18%, 95.69% { opacity: 1; } 100% { opacity: 0; } }
+    .out { animation: out 20.4s linear infinite; }
+    @keyframes out { 0%, 49.61% { opacity: 0; } 52.84%, 95.69% { opacity: 1; } 100% { opacity: 0; } }
+    .no { animation: no 20.4s linear infinite; }
+    @keyframes no { 0%, 28.04% { opacity: 0; } 31.27%, 95.69% { opacity: 1; } 100% { opacity: 0; } }
+    .yes { animation: yes 20.4s linear infinite; }
+    @keyframes yes { 0%, 61.47% { opacity: 0; } 64.71%, 95.69% { opacity: 1; } 100% { opacity: 0; } }
+    .k0 { animation: k0 20.4s linear infinite; }
+    @keyframes k0 { 0%, 20.49% { stroke-dashoffset: 100; opacity: 1; } 26.96%, 95.69% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    .k0d { animation: k0d 20.4s linear infinite; }
+    @keyframes k0d { 0%, 20.38% { stroke-dashoffset: 0; opacity: 0; } 20.49% { stroke-dashoffset: 0; opacity: 1; } 26.96% { stroke-dashoffset: -100; opacity: 1; } 28.04%, 100% { stroke-dashoffset: -100; opacity: 0; } }
+    .c0 { animation: c0 20.4s linear infinite; }
+    @keyframes c0 { 0%, 18.33% { opacity: 0; } 21.57%, 95.69% { opacity: 1; } 100% { opacity: 0; } }
+    .v0 { animation: v0 20.4s linear infinite; }
+    @keyframes v0 { 0%, 26.96% { opacity: 0; } 30.2%, 95.69% { opacity: 1; } 100% { opacity: 0; } }
+    .k1 { animation: k1 20.4s linear infinite; }
+    @keyframes k1 { 0%, 30.2% { stroke-dashoffset: 100; opacity: 1; } 36.67%, 95.69% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    .k1d { animation: k1d 20.4s linear infinite; }
+    @keyframes k1d { 0%, 30.09% { stroke-dashoffset: 0; opacity: 0; } 30.2% { stroke-dashoffset: 0; opacity: 1; } 36.67% { stroke-dashoffset: -100; opacity: 1; } 37.75%, 100% { stroke-dashoffset: -100; opacity: 0; } }
+    .c1 { animation: c1 20.4s linear infinite; }
+    @keyframes c1 { 0%, 28.04% { opacity: 0; } 31.27%, 95.69% { opacity: 1; } 100% { opacity: 0; } }
+    .v1 { animation: v1 20.4s linear infinite; }
+    @keyframes v1 { 0%, 36.67% { opacity: 0; } 39.9%, 95.69% { opacity: 1; } 100% { opacity: 0; } }
+    .k2 { animation: k2 20.4s linear infinite; }
+    @keyframes k2 { 0%, 39.9% { stroke-dashoffset: 100; opacity: 1; } 46.37%, 95.69% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    .k2d { animation: k2d 20.4s linear infinite; }
+    @keyframes k2d { 0%, 39.79% { stroke-dashoffset: 0; opacity: 0; } 39.9% { stroke-dashoffset: 0; opacity: 1; } 46.37% { stroke-dashoffset: -100; opacity: 1; } 47.45%, 100% { stroke-dashoffset: -100; opacity: 0; } }
+    .c2 { animation: c2 20.4s linear infinite; }
+    @keyframes c2 { 0%, 37.75% { opacity: 0; } 40.98%, 95.69% { opacity: 1; } 100% { opacity: 0; } }
+    .v2 { animation: v2 20.4s linear infinite; }
+    @keyframes v2 { 0%, 46.37% { opacity: 0; } 49.61%, 95.69% { opacity: 1; } 100% { opacity: 0; } }
+    .k3 { animation: k3 20.4s linear infinite; }
+    @keyframes k3 { 0%, 55% { stroke-dashoffset: 100; opacity: 1; } 61.47%, 95.69% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    .k3d { animation: k3d 20.4s linear infinite; }
+    @keyframes k3d { 0%, 54.89% { stroke-dashoffset: 0; opacity: 0; } 55% { stroke-dashoffset: 0; opacity: 1; } 61.47% { stroke-dashoffset: -100; opacity: 1; } 62.55%, 100% { stroke-dashoffset: -100; opacity: 0; } }
+    .c3 { animation: c3 20.4s linear infinite; }
+    @keyframes c3 { 0%, 52.84% { opacity: 0; } 56.08%, 95.69% { opacity: 1; } 100% { opacity: 0; } }
+    .v3 { animation: v3 20.4s linear infinite; }
+    @keyframes v3 { 0%, 61.47% { opacity: 0; } 64.71%, 95.69% { opacity: 1; } 100% { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <rect x="1" y="1" width="798" height="522" rx="22" fill="url(#sea)" stroke="#3a527f"/>

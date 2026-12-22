@@ -8,18 +8,18 @@
     </linearGradient>
   </defs>
   <style>
-    /* Text never moves or hides. Base styles are the final frame; every animation shares one 14s loop. */
+    /* Text never moves or hides. Base styles are the final frame; every animation shares one 12.5s loop. */
     text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f3f7fc; }
     .soft { fill: #b9c8e2; } .owner { fill: #f0bd68; } .agent { fill: #a9c4f5; } .drift { fill: #ff9d8c; } .ok { fill: #8ee0bb; } .ink { fill: #241a0b; }
     .b { font-weight: 700; }
     .lit { stroke-dasharray: 100 100; }
     .dot { stroke-dasharray: 0.1 200; opacity: 0; }
-    .st { animation: st 14s linear infinite; }
-    @keyframes st { 0%, 4% { opacity: 0; } 7%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .ta { animation: ta 14s linear infinite; }
-    @keyframes ta { 0%, 38% { opacity: 0; } 41%, 96% { opacity: 1; } 100% { opacity: 0; } }
-    .ln { animation: ln 14s linear infinite; }
-    @keyframes ln { 0%, 18% { stroke-dashoffset: 100; opacity: 1; } 32%, 96% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+    .st { animation: st 12.5s linear infinite; }
+    @keyframes st { 0%, 4.48% { opacity: 0; } 7.84%, 95.52% { opacity: 1; } 100% { opacity: 0; } }
+    .ta { animation: ta 12.5s linear infinite; }
+    @keyframes ta { 0%, 42.56% { opacity: 0; } 45.92%, 95.52% { opacity: 1; } 100% { opacity: 0; } }
+    .ln { animation: ln 12.5s linear infinite; }
+    @keyframes ln { 0%, 20.16% { stroke-dashoffset: 100; opacity: 1; } 35.84%, 95.52% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
     @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
   </style>
   <rect x="1" y="1" width="798" height="342" rx="22" fill="url(#sea)" stroke="#3a527f"/>
