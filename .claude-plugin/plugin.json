@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "keelson",
+  "version": "1.1.1",
+  "description": "Your AI agent asks you before big decisions, not before every step. It decides how to do the work. When a step would change what you want or why, it stops and brings you a short question with options. After you install it, write \"adopt keelson\" in your project.",
+  "author": {
+    "name": "InnoVestrum",
+    "url": "https://github.com/innovestrum"
+  },
+  "homepage": "https://github.com/innovestrum/keelson",
+  "repository": "https://github.com/innovestrum/keelson",
+  "license": "MIT",
+  "keywords": [
+    "ai-agents",
+    "human-in-the-loop",
+    "strategy",
+    "tactics",
+    "escalation",
+    "agents-md",
+    "skills",
+    "claude-code",
+    "codex"
+  ],
+  "supportUrl": "https://github.com/innovestrum/keelson/issues",
+  "documentationUrl": "https://github.com/innovestrum/keelson#readme"
+}
