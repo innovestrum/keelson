@@ -1,22 +1,24 @@
 # AGENTS.md — working on keelson itself
 
-keelson is three ideas for any repo: the **intent** is written before the code, the agent
-makes every move inside **the line**, and a move that would change the intent
-**escalates** to the owner. It ships **two skills**: **`adopt-keelson`** (three questions,
-then the core; later the extras and upgrades) and **`tune-gates`** (the gates extra). This
-file governs work **on keelson**; it is not the template the skills write (that is
-`templates/core/AGENTS.core.md`).
+keelson answers one question for any repo: **whose call is this?** The **intent** is
+written before the code, the agent makes every move inside **the line**, and a move that
+would change the intent **escalates** to the owner. One skill, `adopt-keelson`, asks three
+questions and writes one `AGENTS.md` page and three skills into the client repo. This file
+governs work **on keelson**; it is not the page the skill writes.
 
-## Core and extras
+## What belongs here
 
-- **The core is one page and three skills** (`templates/core/`), useful in any repo, with no
-  tracker, subagents or CI assumed. Something joins it only if every adopter needs it and
-  one of the three ideas breaks without it. Otherwise it is an extra, or it isn't here.
+- **Only what those three ideas can't work without.** How to write code, run CI, move
+  statuses, review designs or schedule agents is the client's own process. It was here
+  through 0.6.0 and buried the idea.
 - **Three interview questions, one placeholder each** (`{{intent_home}}`,
-  `{{strategic_calls}}`, `{{ask_channel}}`). A fourth one needs the owner's yes.
-- **Extras lean on the core, never the reverse.** A core file doesn't name an extra.
+  `{{strategic_calls}}`, `{{ask_channel}}`). A fourth one, or a fourth skill, needs the
+  owner's yes.
+- **No tracker, subagents or CI assumed.** Name the action, never a tool's command.
 - **cruiso is where ideas get tried, not a spec to mirror.** Its harness is meant to outgrow
-  this pack; port a piece only when a second repo would want it.
+  this pack.
+- keelson says **when** to ask;
+  [keelboard](https://github.com/innovestrum/keelboard) is **where**. Board features go there.
 
 ## The golden rule (holds for every file here)
 
@@ -25,8 +27,7 @@ file governs work **on keelson**; it is not the template the skills write (that 
 exit-code lies, auto-behaviours, paywalls), and **pointers** (use X here, not Y).
 Cut generic CLI/API syntax, config-file formats, and obvious procedure. Read like
 a senior engineer's terse handover note, not a tutorial. Aim short; re-cut after
-drafting. This rule is itself ported from the InnoVestrum standards, which the
-Standards extra can carry into client repos.
+drafting.
 
 ## Engineering standards
 
@@ -58,29 +59,20 @@ symlinks, so the code rules bind whatever code it grows (scripts, checks).
 
 ## How the pieces fit
 
-- **Two skills, one shared template set.** Templates and tracker notes live **once** at the
-  plugin root: `templates/core/`, `templates/extras/` (`AGENTS.extras.md`, `skills/`,
-  `agents/`) and `references/tracker-notes.md`. Each skill folder symlinks them in
-  (`skills/<skill>/templates → ../../templates`, same for `references`) and reads them as if
-  local. Don't add a second copy of a template inside a skill folder.
-- **`tune-gates` owns the gates**: rounds, which-gate-when selection and the four gate
-  templates. `adopt-keelson` points there; change gate logic in `tune-gates` only.
-- **Extras refer to client `AGENTS.md` sections by heading, never by number**: a client has
-  only the sections it adopted. Renaming a heading means changing every skill that cites it.
-- **Templates are plain language with `{{placeholders}}`.** Name the action
-  ("create the issue", "open the change", "set status to `<column>`"); never
-  hardcode `gh`/`glab`/a tracker's commands. The only `{{placeholders}}` are repo
-  conventions (vocabulary, status columns, branch pattern, size cap, paths),
-  filled from the interview. The agent derives the tracker's actual commands from
-  the chosen tracker + the folded **Tracker notes**.
-- **Tracker specifics live once**, in `references/tracker-notes.md` — traps,
-  bindings, endpoints only. The establisher folds the chosen section into the
-  client `AGENTS.md`.
-- **Dual delivery, single copy.** Claude installs the whole plugin to its cache (in-plugin
-  symlinks are preserved/dereferenced, so each skill resolves its `templates/`); Codex
-  discovers each skill under `.agents/skills/<skill>` — a symlink to the real `skills/<skill>/`
-  (Codex follows the nested `templates` symlink within the clone). Root files (`README.md`,
-  this `AGENTS.md`, `LICENSE`, packaging) are repo docs only.
+- `skills/adopt-keelson/` is the whole product: `SKILL.md` and the four files it fills,
+  `templates/`. `.agents/skills/adopt-keelson` is a symlink to it, for Codex; Claude Code
+  installs the plugin from `.claude-plugin/`.
+- **Try a text change before merging it:** adopt into a toy repo, then give a fresh session
+  one task inside the line and one that tempts it across. Wording that reads well can still
+  change nothing.
+
+## Pictures
+
+The README explains with pictures, so `assets/*.svg` are the one exception to
+Mermaid-first. They are hand-editable, animated with CSS only: GitHub shows them through `<img>`,
+where scripts and web fonts don't run. Each carries its own background, so it works in both
+themes. **The styles without animation are the final frame**: that is what reduced-motion
+readers and non-animating viewers get. Amber is the owner, blue the agent, coral drift.
 
 ## Distribution & updates (read before "fixing" an install)
 
@@ -99,25 +91,3 @@ symlinks, so the code rules bind whatever code it grows (scripts, checks).
   `/plugin marketplace update keelson` then `/plugin update keelson`. Cache lives at
   `~/.claude/plugins/cache/<marketplace>/<plugin>/<version>/`; if an update won't take,
   `/plugin uninstall keelson` + reinstall forces a clean fetch.
-
-## When changing the extras
-
-- **Templates are actor-neutral.** The main session and delegated subagents run the same
-  skills, so a template says *escalate* (never "ask the user" / "stop and ask in chat"),
-  and orchestrator moves — merge, recap, close-out — live in `track-status`, not in the
-  steps a loop-runner runs. Who-does-what is the *Delegation* section, written once.
-- **Role templates (`templates/extras/agents/`) carry the contract only** — job, return shape,
-  escalation, model as a tier placeholder. Commands and toolchain traps stay in the
-  client `AGENTS.md` (*Branch & change rules*, *Tracker notes*), never in a role file.
-- **`product-quorum` belongs to the Roles extra**: its views need separate contexts, so it
-  isn't written without subagents.
-- Keep each template a **thin** port of its cruiso origin — the discipline, not the
-  Cruiso-specific detail. If a placeholder isn't a repo convention, it doesn't
-  belong; push tracker mechanics to `tracker-notes.md`.
-- Each template must read sensibly on its own and defer to the client `AGENTS.md` for
-  anything configurable.
-- **The four gates are a family** — `review-gate` (spec → implementation),
-  `source-change-gate` (the source itself changed; ported from cruiso `design-visual-gate`),
-  `source-sync-gate` (source ↔ implementation), `parity-gate` (`{{target}}` ↔ `{{target}}`).
-  Each template's boundary footer says which pair it is *not* — keep those in sync when you
-  touch one. Gate **selection** logic belongs in `tune-gates`, not the templates.

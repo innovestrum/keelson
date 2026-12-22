@@ -1,4 +1,4 @@
-<!-- TEMPLATE: the whole core, one page of the client AGENTS.md. Delete this comment on write. -->
+<!-- TEMPLATE: a section of the client AGENTS.md. Delete this comment on write. -->
 # How we work
 
 **Intent → work → ask → answer → updated intent.** If a rule here conflicts with

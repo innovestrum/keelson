@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" width="800" height="440" role="img" aria-labelledby="t d">
+  <title id="t">The line</title>
+  <desc id="d">Each move the agent is about to make meets one question: would this change the intent? Looking up prices at once, adding a test and renaming a helper would not, so the agent just does them. Dropping guest orders would, so you decide.</desc>
+  <defs>
+    <linearGradient id="sea" x1="0" y1="0" x2="0.65" y2="1">
+      <stop offset="0" stop-color="#1d2e51"/>
+      <stop offset="1" stop-color="#0f1c34"/>
+    </linearGradient>
+  </defs>
+  <style>
+    /* Base styles are the final frame; every animation shares one 14s loop. */
+    text { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #f3f7fc; }
+    .soft { fill: #b9c8e2; } .owner { fill: #f0bd68; } .agent { fill: #a9c4f5; } .drift { fill: #ff9d8c; } .ok { fill: #8ee0bb; }
+    .b { font-weight: 700; }
+    .m0 { animation: m0 14s ease-in-out infinite; }
+    @keyframes m0 { 0%, 4% { opacity: 0; transform: translate(190px, -155px); } 6.5%, 13% { opacity: 1; transform: translate(190px, -141px); } 18%, 97% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+    .v0 { animation: v0 14s linear infinite; }
+    @keyframes v0 { 0%, 17% { opacity: 0; transform: translate(0, 0px); } 19%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+    .m1 { animation: m1 14s ease-in-out infinite; }
+    @keyframes m1 { 0%, 23% { opacity: 0; transform: translate(190px, -213px); } 25.5%, 32% { opacity: 1; transform: translate(190px, -199px); } 37%, 97% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+    .v1 { animation: v1 14s linear infinite; }
+    @keyframes v1 { 0%, 36% { opacity: 0; transform: translate(0, 0px); } 38%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+    .m2 { animation: m2 14s ease-in-out infinite; }
+    @keyframes m2 { 0%, 42% { opacity: 0; transform: translate(-190px, -155px); } 44.5%, 51% { opacity: 1; transform: translate(-190px, -141px); } 56%, 97% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+    .v2 { animation: v2 14s linear infinite; }
+    @keyframes v2 { 0%, 55% { opacity: 0; transform: translate(0, 0px); } 57%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+    .m3 { animation: m3 14s ease-in-out infinite; }
+    @keyframes m3 { 0%, 61% { opacity: 0; transform: translate(190px, -271px); } 63.5%, 70% { opacity: 1; transform: translate(190px, -257px); } 75%, 97% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+    .v3 { animation: v3 14s linear infinite; }
+    @keyframes v3 { 0%, 74% { opacity: 0; transform: translate(0, 0px); } 76%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+    .note { animation: note 14s linear infinite; }
+    @keyframes note { 0%, 56% { opacity: 0; transform: translate(0, 8px); } 58.5%, 96.5% { opacity: 1; transform: none; } 100% { opacity: 0; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="1" y="1" width="798" height="438" rx="22" fill="url(#sea)" stroke="#3a527f"/>
+  <text x="400" y="62" font-size="28" text-anchor="middle" class="b">Would this move change the intent?</text>
+  <rect x="36" y="168" width="348" height="244" rx="16" fill="#16243f" stroke="#3a527f" stroke-width="2"/>
+  <rect x="416" y="168" width="348" height="244" rx="16" fill="#16243f" stroke="#3a527f" stroke-width="2"/>
+  <text x="56" y="210" font-size="24"><tspan class="b agent">No</tspan><tspan dx="8">→ the agent does it</tspan></text>
+  <text x="436" y="210" font-size="24"><tspan class="b owner">Yes</tspan><tspan dx="8">→ you decide</tspan></text>
+  <g class="note"><text x="436" y="324" font-size="20" class="soft">Asked before it is built,</text><text x="436" y="352" font-size="20" class="soft">while the rest goes on.</text></g>
+  <g class="m0"><rect x="52" y="236" width="316" height="46" rx="10" fill="#263963" stroke="#7d93bf" stroke-width="2"/><rect class="v0" x="52" y="236" width="316" height="46" rx="10" fill="none" stroke="#8ee0bb" stroke-width="2.5"/><text x="70" y="267" font-size="22">look up prices at once</text><g class="v0"><circle cx="342" cy="259" r="13" fill="#8ee0bb"/><path d="M336.5,259.5 l4,4.5 l7.5,-9" fill="none" stroke="#0f1c34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <g class="m1"><rect x="52" y="294" width="316" height="46" rx="10" fill="#263963" stroke="#7d93bf" stroke-width="2"/><rect class="v1" x="52" y="294" width="316" height="46" rx="10" fill="none" stroke="#8ee0bb" stroke-width="2.5"/><text x="70" y="325" font-size="22">add a test</text><g class="v1"><circle cx="342" cy="317" r="13" fill="#8ee0bb"/><path d="M336.5,317.5 l4,4.5 l7.5,-9" fill="none" stroke="#0f1c34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+  <g class="m2"><rect x="432" y="236" width="316" height="46" rx="10" fill="#263963" stroke="#7d93bf" stroke-width="2"/><rect class="v2" x="432" y="236" width="316" height="46" rx="10" fill="none" stroke="#f0bd68" stroke-width="2.5"/><text x="450" y="267" font-size="22">drop guest orders</text><g class="v2"><circle cx="722" cy="259" r="13" fill="#f0bd68"/><text x="722" y="266" font-size="20" text-anchor="middle" class="b" style="fill:#241a0b">?</text></g></g>
+  <g class="m3"><rect x="52" y="352" width="316" height="46" rx="10" fill="#263963" stroke="#7d93bf" stroke-width="2"/><rect class="v3" x="52" y="352" width="316" height="46" rx="10" fill="none" stroke="#8ee0bb" stroke-width="2.5"/><text x="70" y="383" font-size="22">rename a helper</text><g class="v3"><circle cx="342" cy="375" r="13" fill="#8ee0bb"/><path d="M336.5,375.5 l4,4.5 l7.5,-9" fill="none" stroke="#0f1c34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+</svg>

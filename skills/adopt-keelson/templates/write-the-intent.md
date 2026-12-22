@@ -28,5 +28,9 @@ called throwaway.
    turn; the request was the go-ahead. One that crosses it → `ask-board`, quoting that
    move, and start only the moves that don't depend on the answer.
 
-**When the work ends,** read the result against Goal and Not doing, not against Plan. A
-finished plan that misses the goal isn't done.
+**Found something outside Goal?** It gets its own intent, or a line to the owner. It never
+quietly grows this one.
+
+**When the work ends,** read the result against Goal and Not doing, not against Plan: a
+finished plan that misses the goal isn't done. If users will notice the change, let a fresh
+context do this check. The one that built it shares its own blind spots.

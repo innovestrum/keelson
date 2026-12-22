@@ -1,8 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "keelson",
-  "version": "0.7.0",
-  "description": "Keep AI agents fast and on course in any repo: the intent is written before the code, the agent makes every move that fits it, and a move that would change it comes to you as a question. The adopt-keelson skill asks three questions and writes one AGENTS.md page plus three short skills. Optional extras: an issue loop for any tracker (GitHub, GitLab, Jira, Linear), quality gates (tune-gates), milestones, subagent roles, doc care.",
+  "version": "1.0.0",
+  "description": "Teaches an AI agent to tell its calls from yours. The intent is written before the code, the agent makes every move that fits it, and a move that would change it comes to you as a question. Three questions to set up; one AGENTS.md page and three short skills.",
   "author": {
     "name": "InnoVestrum",
     "url": "https://github.com/innovestrum"
@@ -11,16 +11,14 @@
   "repository": "https://github.com/innovestrum/keelson",
   "license": "MIT",
   "keywords": [
-    "agentic-workflow",
-    "issue-driven",
-    "tracker-agnostic",
+    "ai-agents",
+    "human-in-the-loop",
+    "spec-drift",
+    "escalation",
+    "intent",
     "agents-md",
     "skills",
-    "github",
-    "gitlab",
-    "jira",
-    "linear",
-    "codex",
-    "claude-code"
+    "claude-code",
+    "codex"
   ]
 }
