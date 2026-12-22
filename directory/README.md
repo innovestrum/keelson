@@ -9,7 +9,9 @@ keelson gives it one clear rule for when to ask.
 Before each step, the agent asks itself: does this change the strategy? If not, it does the step
 alone. If yes, it stops and brings you a short question with options and a recommendation.
 
-![Without keelson, the agent removes guest orders to be faster, leaves the plan, and you notice too late. With keelson, it asks "Can I remove guest orders?", you say "No, keep them", and it goes straight to the goal.](drift.png)
+For example, you ask for a faster checkout. Without keelson, the agent removes guest orders to be
+faster, and you notice too late. With keelson, it asks "Can I remove guest orders?", you say "No,
+keep them", and the work goes on.
 
 ## Start here
 
@@ -35,5 +37,5 @@ text files in your project, and you can change them.
 - It is text only. It runs no code of its own and sends no data anywhere.
 - Your tracker, tests and code reviews stay the same.
 
-[More pictures and details](https://github.com/innovestrum/keelson) ·
+[Pictures and details on GitHub](https://github.com/innovestrum/keelson) ·
 [Questions and problems](https://github.com/innovestrum/keelson/issues) · MIT
